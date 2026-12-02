@@ -91,13 +91,18 @@ curl -G "https://api.dataxapi.com/v1/instagram/users/get" \
 | `instagram.users.get` | Instagram user profile (Instagram 用户资料) | Get an Instagram user's profile by handle: name, bio, follower and following counts, verification, whether it is private, and the website and links the profile gives. | $0.0011 per call | one object |
 | `instagram.users.posts.list` | Instagram user posts (Instagram 用户帖子) | Get a page of what an Instagram user posted, by handle, 12 a page, or its reels only: caption, like, comment and play counts, time posted, image and video addresses, and the other authors of a collab post. | $0.002 per call | up to 12 |
 | `instagram.users.search` | Instagram user search (Instagram 用户搜索) | Search Instagram accounts by keyword, about 50 in one answer and no further pages: handle, name, avatar, verification, whether it is private. | $0.004 per call | up to 50 |
+| `instagram.reels.search` | Instagram reels search (Instagram Reels 搜索) | Search Instagram reels by keyword, about ten in one answer and no further pages: caption, likes, comments, time posted, length, still, hashtags and the author's handle. | $0.002 per call | up to 10 |
+| `instagram.users.tagged_posts.list` | Instagram tagged posts (Instagram 用户被标记的帖子) | Get a page of the posts others published that tag an Instagram account, its profile's Tagged tab, by handle: caption, poster, likes and comments, a reel's plays and length, time posted, hashtags. About 20 a page, with more pages behind a cursor. | $0.003 per call | up to 21 |
+| `instagram.users.stories.list` | Instagram user stories (Instagram 用户快拍) | Get every story an Instagram account has up now, by handle, in one answer: time posted, picture, video address and length. Stories go after 24 hours and carry no caption or counts. | $0.004 per call | up to 100 |
+| `instagram.posts.likers.list` | Instagram post likers (Instagram 帖子点赞用户) | Get the accounts that liked an Instagram post, by shortcode or link, up to about 2,000 in one answer and no further pages: handle, name, avatar, verification, whether it is private. | $0.002 per call | up to 2000 |
+| `instagram.users.related` | Instagram similar accounts (Instagram 相似账号) | Get the accounts Instagram suggests as similar to one account, by handle, about 50 in one answer and no further pages: handle, name, avatar, verification, whether it is private. | $0.003 per call | up to 50 |
 | `instagram.posts.media.get` | Instagram video and photo downloader (Instagram 视频和图片下载地址) | Give an Instagram post or reel by shortcode or link and get the address of every file it has: the video and its still, or each picture and video of a carousel, numbered in order, with width, height and when each address expires; once they have, another call gives new ones. | $0.002 per call | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its page: https://dataxapi.com/apis/instagram/?ref=skills-dataxapi-instagram, one link per endpoint. To read it here, take its Markdown version, https://dataxapi.com/apis/instagram.md, which links each endpoint's.
 
 ## Paging and money
 
-- One call returns one page (12 to 50 items on a typical page here). `page.next_cursor` is passed back as `cursor` for the next page; each page is a new call, charged again. Page only when the task needs more.
+- One call returns one page (1 to 1000 items on a typical page here). `page.next_cursor` is passed back as `cursor` for the next page; each page is a new call, charged again. Page only when the task needs more.
 - Reading on in a result that was cut (`read_more`, `dataxapi more`) is free for 24 hours.
 - Tell the user the price before calls that add up, and cap them: `max_price` (MCP), `--max-price` (command line), `X-Max-Price` (REST).
 - On `insufficient_balance` or `key_budget_exceeded` stop and tell the user. Never retry `not_found`.
