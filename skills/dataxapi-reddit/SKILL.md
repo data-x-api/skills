@@ -1,14 +1,14 @@
 ---
 name: dataxapi-reddit
-description: "Public Reddit data through DataXAPI: posts, users, communities, trends. 11 endpoints, $0.0020 a call, a failed call is free. Use when the user asks about Reddit content, accounts, comments or trends, or gives a Reddit link, ID or account name. 通过 DataXAPI 取Reddit的公开数据：帖子、用户、社区、热榜。11 个接口，一次 $0.0020，失败不收费。用户问到Reddit的内容、账号、评论或热点，或给出Reddit的链接、编号、账号名时使用。"
+description: "Public Reddit data through DataXAPI: posts, users, communities, trends. 13 endpoints, $0.0020 a call, a failed call is free. Use when the user asks about Reddit content, accounts, comments or trends, or gives a Reddit link, ID or account name. 通过 DataXAPI 取Reddit的公开数据：帖子、用户、社区、热榜。13 个接口，一次 $0.0020，失败不收费。用户问到Reddit的内容、账号、评论或热点，或给出Reddit的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Reddit数据 API · Reddit data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 11 Reddit endpoints, $0.0020 a call, each at its own price (listed below). No Reddit account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 13 Reddit endpoints, $0.0020 a call, each at its own price (listed below). No Reddit account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Reddit data (Reddit的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 11 Reddit endpoints with their prices and the questions each one answers. It was generated from catalog revision dc959672dd18e2d0.
+DataXAPI returns public Reddit data (Reddit的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 13 Reddit endpoints with their prices and the questions each one answers. It was generated from catalog revision 81e768470ceac4fe.
 
 What one call returns: `reddit.posts.search` with `query=saturn rings`, a recorded answer (7 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 

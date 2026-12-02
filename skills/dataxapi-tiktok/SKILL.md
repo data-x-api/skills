@@ -1,14 +1,14 @@
 ---
 name: dataxapi-tiktok
-description: "Public TikTok data through DataXAPI: videos, hashtags, users, comments, ad library, Creative Center, TikTok Shop. 19 endpoints, $0.0020 a call, a failed call is free. Use when the user asks about TikTok content, accounts, comments or trends, or gives a TikTok link, ID or account name. 通过 DataXAPI 取TikTok的公开数据：视频、话题、用户、评论、广告库、创意中心、TikTok Shop。19 个接口，一次 $0.0020，失败不收费。用户问到TikTok的内容、账号、评论或热点，或给出TikTok的链接、编号、账号名时使用。"
+description: "Public TikTok data through DataXAPI: videos, hashtags, users, comments, trends, ad library, Creative Center, TikTok Shop. 20 endpoints, $0.0020 a call, a failed call is free. Use when the user asks about TikTok content, accounts, comments or trends, or gives a TikTok link, ID or account name. 通过 DataXAPI 取TikTok的公开数据：视频、话题、用户、评论、热榜、广告库、创意中心、TikTok Shop。20 个接口，一次 $0.0020，失败不收费。用户问到TikTok的内容、账号、评论或热点，或给出TikTok的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # TikTok数据 API · TikTok data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 19 TikTok endpoints, $0.0020 a call, each at its own price (listed below). No TikTok account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 20 TikTok endpoints, $0.0020 a call, each at its own price (listed below). No TikTok account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public TikTok data (TikTok的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 19 TikTok endpoints with their prices and the questions each one answers. It was generated from catalog revision dc959672dd18e2d0.
+DataXAPI returns public TikTok data (TikTok的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 20 TikTok endpoints with their prices and the questions each one answers. It was generated from catalog revision 81e768470ceac4fe.
 
 What one call returns: `tiktok.videos.search` with `query=space station`, a recorded answer (30 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
