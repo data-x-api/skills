@@ -20,6 +20,7 @@ dataxapi-telegram	dataxapi-telegram	Telegram数据 API · Telegram data API · D
 dataxapi-threads	dataxapi-threads	Threads数据 API · Threads data API · DataXAPI
 dataxapi-tieba	dataxapi-tieba	百度贴吧数据 API · Baidu Tieba data API · DataXAPI
 dataxapi-tiktok	dataxapi-tiktok	TikTok数据 API · TikTok data API · DataXAPI
+dataxapi-toutiao	dataxapi-toutiao	今日头条数据 API · Toutiao data API · DataXAPI
 dataxapi-wechat-channels	dataxapi-wechat-channels	微信视频号数据 API · WeChat Channels data API · DataXAPI
 dataxapi-wechat-mp	dataxapi-wechat-mp	微信公众号数据 API · WeChat Official Accounts data API · DataXAPI
 dataxapi-wechat	dataxapi-wechat	微信搜一搜数据 API · WeChat Search data API · DataXAPI
