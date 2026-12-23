@@ -1,14 +1,14 @@
 ---
 name: dataxapi-linkedin
-description: "Public LinkedIn data through DataXAPI: posts, users, companies, ad library, jobs. 12 endpoints, $0.0008 to $0.0080 a call, a failed call is free. Use when the user asks about LinkedIn content, accounts, comments or trends, or gives a LinkedIn link, ID or account name. 通过 DataXAPI 取LinkedIn的公开数据：帖子、用户、公司、广告库、jobs。12 个接口，一次 $0.0008 到 $0.0080，失败不收费。用户问到LinkedIn的内容、账号、评论或热点，或给出LinkedIn的链接、编号、账号名时使用。"
+description: "Public LinkedIn data through DataXAPI: posts, users, companies, ad library, jobs. 13 endpoints, $0.0008 to $0.0080 a call, a failed call is free. Use when the user asks about LinkedIn content, accounts, comments or trends, or gives a LinkedIn link, ID or account name. 通过 DataXAPI 取LinkedIn的公开数据：帖子、用户、公司、广告库、jobs。13 个接口，一次 $0.0008 到 $0.0080，失败不收费。用户问到LinkedIn的内容、账号、评论或热点，或给出LinkedIn的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # LinkedIn数据 API · LinkedIn data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 12 LinkedIn endpoints, $0.0008 to $0.0080 a call, each at its own price (listed below). No LinkedIn account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 13 LinkedIn endpoints, $0.0008 to $0.0080 a call, each at its own price (listed below). No LinkedIn account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public LinkedIn data (LinkedIn的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 12 LinkedIn endpoints with their prices and the questions each one answers. It was generated from catalog revision 19eb75f301ff1b75.
+DataXAPI returns public LinkedIn data (LinkedIn的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 13 LinkedIn endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
 
 What one call returns: `linkedin.companies.posts.list` with `username=unesco`, a recorded answer (10 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -95,6 +95,7 @@ curl -G "https://api.dataxapi.com/v1/linkedin/companies/posts/list" \
 | `linkedin.jobs.search` | LinkedIn job search (LinkedIn 职位搜索) | Search LinkedIn's public job listings by keyword, optionally in a place: title, the company hiring with its page and logo, where the work is, and the listing's link. Ten a page, with more pages behind a cursor. No description, pay or date posted. | $0.0008 per call | up to 10 |
 | `linkedin.companies.search` | LinkedIn company search (LinkedIn 公司搜索) | Search LinkedIn company pages by keyword, up to 20 in one answer and no further pages: ID, handle, name, logo, industry and place. The handle goes unchanged to the company page and company posts endpoints. | $0.008 per call | up to 20 |
 | `linkedin.posts.comments.list` | LinkedIn post comments (LinkedIn 帖子评论) | Get the newest 20 comments on a LinkedIn post, by the post's link, no further pages: text, time, likes, replies, whether pinned or edited, and the commenter's name, handle, picture and profile headline. | $0.005 per call | up to 20 |
+| `linkedin.jobs.get` | LinkedIn job details (领英职位详情) | Look up one LinkedIn job by ID: company, location, full description, date posted and apply link. | $0.003 per call | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its page: https://dataxapi.com/apis/linkedin/?ref=skills-dataxapi-linkedin, one link per endpoint. To read it here, take its Markdown version, https://dataxapi.com/apis/linkedin.md, which links each endpoint's.
 

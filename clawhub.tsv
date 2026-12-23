@@ -5,30 +5,95 @@ brand-mentions	dataxapi-brand-mentions	品牌与关键词舆情 · Brand and key
 comment-analysis	dataxapi-comment-analysis	评论分析 · Comment analysis · DataXAPI
 competitor-monitoring	dataxapi-competitor-monitoring	竞品账号监测 · Competitor monitoring · DataXAPI
 creator-video-transcripts	dataxapi-creator-video-transcripts	博主视频转文字 · A creator's videos to text · DataXAPI
+dataxapi-afu	dataxapi-afu	蚂蚁阿福数据 API · Ant Afu data API · DataXAPI
+dataxapi-ai-search	dataxapi-ai-search	AI 提问量数据 API · AI prompt volume data API · DataXAPI
+dataxapi-airbnb	dataxapi-airbnb	Airbnb数据 API · Airbnb data API · DataXAPI
+dataxapi-alibaba-1688	dataxapi-alibaba-1688	1688数据 API · 1688 data API · DataXAPI
+dataxapi-alibaba	dataxapi-alibaba	阿里巴巴国际站数据 API · Alibaba.com data API · DataXAPI
+dataxapi-aliexpress	dataxapi-aliexpress	速卖通数据 API · AliExpress data API · DataXAPI
+dataxapi-amazon	dataxapi-amazon	亚马逊数据 API · Amazon data API · DataXAPI
+dataxapi-app-store	dataxapi-app-store	App Store数据 API · App Store data API · DataXAPI
+dataxapi-baidu	dataxapi-baidu	百度数据 API · Baidu data API · DataXAPI
 dataxapi-bilibili	dataxapi-bilibili	B站数据 API · Bilibili data API · DataXAPI
+dataxapi-bing-cn	dataxapi-bing-cn	必应国内版数据 API · Bing China data API · DataXAPI
+dataxapi-bing	dataxapi-bing	必应数据 API · Bing data API · DataXAPI
+dataxapi-brave	dataxapi-brave	Brave数据 API · Brave data API · DataXAPI
+dataxapi-chatgpt	dataxapi-chatgpt	ChatGPT数据 API · ChatGPT data API · DataXAPI
+dataxapi-claude	dataxapi-claude	Claude数据 API · Claude data API · DataXAPI
+dataxapi-company	dataxapi-company	企业数据数据 API · Company data data API · DataXAPI
+dataxapi-copilot	dataxapi-copilot	Copilot数据 API · Copilot data API · DataXAPI
+dataxapi-deepseek	dataxapi-deepseek	DeepSeek数据 API · DeepSeek data API · DataXAPI
+dataxapi-dewu	dataxapi-dewu	得物数据 API · Dewu data API · DataXAPI
+dataxapi-douban	dataxapi-douban	豆瓣数据 API · Douban data API · DataXAPI
+dataxapi-doubao	dataxapi-doubao	豆包数据 API · Doubao data API · DataXAPI
 dataxapi-douyin	dataxapi-douyin	抖音数据 API · Douyin data API · DataXAPI
+dataxapi-duckduckgo	dataxapi-duckduckgo	DuckDuckGo数据 API · DuckDuckGo data API · DataXAPI
+dataxapi-ebay	dataxapi-ebay	eBay数据 API · eBay data API · DataXAPI
+dataxapi-ernie	dataxapi-ernie	文心数据 API · ERNIE data API · DataXAPI
+dataxapi-etsy	dataxapi-etsy	Etsy数据 API · Etsy data API · DataXAPI
 dataxapi-facebook	dataxapi-facebook	Facebook数据 API · Facebook data API · DataXAPI
+dataxapi-gemini	dataxapi-gemini	Gemini数据 API · Gemini data API · DataXAPI
+dataxapi-glassdoor	dataxapi-glassdoor	Glassdoor数据 API · Glassdoor data API · DataXAPI
 dataxapi-google-maps	dataxapi-google-maps	Google 地图数据 API · Google Maps data API · DataXAPI
+dataxapi-google-play	dataxapi-google-play	Google Play数据 API · Google Play data API · DataXAPI
+dataxapi-google-search	dataxapi-google-search	Google 搜索数据 API · Google Search data API · DataXAPI
 dataxapi-google	dataxapi-google	Google 广告数据 API · Google Ads data API · DataXAPI
+dataxapi-gpt-image	dataxapi-gpt-image	GPT Image数据 API · GPT Image data API · DataXAPI
+dataxapi-grok	dataxapi-grok	Grok数据 API · Grok data API · DataXAPI
+dataxapi-hailuo	dataxapi-hailuo	海螺数据 API · Hailuo data API · DataXAPI
+dataxapi-hongguo	dataxapi-hongguo	红果短剧数据 API · Hongguo data API · DataXAPI
+dataxapi-indeed	dataxapi-indeed	Indeed数据 API · Indeed data API · DataXAPI
 dataxapi-instagram	dataxapi-instagram	Instagram数据 API · Instagram data API · DataXAPI
+dataxapi-jd	dataxapi-jd	京东数据 API · JD.com data API · DataXAPI
+dataxapi-kimi	dataxapi-kimi	Kimi数据 API · Kimi data API · DataXAPI
+dataxapi-kling	dataxapi-kling	可灵数据 API · Kling data API · DataXAPI
 dataxapi-kuaishou	dataxapi-kuaishou	快手数据 API · Kuaishou data API · DataXAPI
 dataxapi-linkedin	dataxapi-linkedin	LinkedIn数据 API · LinkedIn data API · DataXAPI
+dataxapi-meta-ai	dataxapi-meta-ai	Meta AI数据 API · Meta AI data API · DataXAPI
 dataxapi-meta	dataxapi-meta	Meta 广告库数据 API · Meta Ad Library data API · DataXAPI
+dataxapi-metaso	dataxapi-metaso	秘塔数据 API · Metaso data API · DataXAPI
+dataxapi-nano-banana	dataxapi-nano-banana	Nano Banana数据 API · Nano Banana data API · DataXAPI
+dataxapi-naver	dataxapi-naver	Naver数据 API · Naver data API · DataXAPI
+dataxapi-perplexity	dataxapi-perplexity	Perplexity数据 API · Perplexity data API · DataXAPI
 dataxapi-pinterest	dataxapi-pinterest	Pinterest数据 API · Pinterest data API · DataXAPI
+dataxapi-pixverse	dataxapi-pixverse	PixVerse数据 API · PixVerse data API · DataXAPI
+dataxapi-quark	dataxapi-quark	夸克数据 API · Quark data API · DataXAPI
+dataxapi-qwen	dataxapi-qwen	千问数据 API · Qwen data API · DataXAPI
 dataxapi-reddit	dataxapi-reddit	Reddit数据 API · Reddit data API · DataXAPI
+dataxapi-seedance	dataxapi-seedance	即梦视频数据 API · Seedance data API · DataXAPI
+dataxapi-seedream	dataxapi-seedream	即梦图片数据 API · Seedream data API · DataXAPI
+dataxapi-seo	dataxapi-seo	SEO 数据数据 API · SEO data data API · DataXAPI
+dataxapi-shopee	dataxapi-shopee	Shopee数据 API · Shopee data API · DataXAPI
+dataxapi-shopify	dataxapi-shopify	Shopify数据 API · Shopify data API · DataXAPI
+dataxapi-similarweb	dataxapi-similarweb	Similarweb数据 API · Similarweb data API · DataXAPI
+dataxapi-spark	dataxapi-spark	讯飞星火数据 API · iFLYTEK Spark data API · DataXAPI
+dataxapi-taobao	dataxapi-taobao	淘宝数据 API · Taobao data API · DataXAPI
 dataxapi-telegram	dataxapi-telegram	Telegram数据 API · Telegram data API · DataXAPI
+dataxapi-temu	dataxapi-temu	Temu数据 API · Temu data API · DataXAPI
 dataxapi-threads	dataxapi-threads	Threads数据 API · Threads data API · DataXAPI
 dataxapi-tieba	dataxapi-tieba	百度贴吧数据 API · Baidu Tieba data API · DataXAPI
 dataxapi-tiktok	dataxapi-tiktok	TikTok数据 API · TikTok data API · DataXAPI
 dataxapi-toutiao	dataxapi-toutiao	今日头条数据 API · Toutiao data API · DataXAPI
+dataxapi-tripadvisor	dataxapi-tripadvisor	Tripadvisor数据 API · Tripadvisor data API · DataXAPI
+dataxapi-trustpilot	dataxapi-trustpilot	Trustpilot数据 API · Trustpilot data API · DataXAPI
+dataxapi-upwork	dataxapi-upwork	Upwork数据 API · Upwork data API · DataXAPI
+dataxapi-walmart	dataxapi-walmart	沃尔玛数据 API · Walmart data API · DataXAPI
+dataxapi-wan	dataxapi-wan	万相数据 API · Wan data API · DataXAPI
+dataxapi-web	dataxapi-web	网页数据 API · Web data API · DataXAPI
 dataxapi-wechat-channels	dataxapi-wechat-channels	微信视频号数据 API · WeChat Channels data API · DataXAPI
 dataxapi-wechat-mp	dataxapi-wechat-mp	微信公众号数据 API · WeChat Official Accounts data API · DataXAPI
 dataxapi-wechat	dataxapi-wechat	微信搜一搜数据 API · WeChat Search data API · DataXAPI
 dataxapi-weibo	dataxapi-weibo	微博数据 API · Weibo data API · DataXAPI
 dataxapi-x	dataxapi-x	X（推特）数据 API · X (Twitter) data API · DataXAPI
+dataxapi-xianyu	dataxapi-xianyu	闲鱼数据 API · Xianyu data API · DataXAPI
 dataxapi-xiaohongshu	dataxapi-xiaohongshu	小红书数据 API · Xiaohongshu (RedNote) data API · DataXAPI
+dataxapi-yahoo	dataxapi-yahoo	雅虎数据 API · Yahoo data API · DataXAPI
+dataxapi-yelp	dataxapi-yelp	Yelp数据 API · Yelp data API · DataXAPI
 dataxapi-youtube	dataxapi-youtube	YouTube数据 API · YouTube data API · DataXAPI
+dataxapi-yuanbao	dataxapi-yuanbao	元宝数据 API · Yuanbao data API · DataXAPI
 dataxapi-zhihu	dataxapi-zhihu	知乎数据 API · Zhihu data API · DataXAPI
+dataxapi-zhipu	dataxapi-zhipu	智谱数据 API · Zhipu data API · DataXAPI
+dataxapi-zillow	dataxapi-zillow	Zillow数据 API · Zillow data API · DataXAPI
 dataxapi	dataxapi	DataXAPI
 douyin-comments	dataxapi-douyin-comments	抖音评论采集 · Douyin comments · DataXAPI
 douyin-creator	dataxapi-douyin-creator	抖音博主资料与作品 · Douyin creator profile and videos · DataXAPI

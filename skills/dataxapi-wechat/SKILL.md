@@ -1,14 +1,14 @@
 ---
 name: dataxapi-wechat
-description: "Public WeChat Search data through DataXAPI: posts, accounts, keywords, index, miniprograms. 6 endpoints, $0.0200 to $0.1 a call, a failed call is free. Use when the user asks about WeChat Search content, accounts, comments or trends, or gives a WeChat Search link, ID or account name. 通过 DataXAPI 取微信搜一搜的公开数据：帖子、公众号、关键词、index、miniprograms。6 个接口，一次 $0.0200 到 $0.1，失败不收费。用户问到微信搜一搜的内容、账号、评论或热点，或给出微信搜一搜的链接、编号、账号名时使用。"
+description: "Public WeChat Search data through DataXAPI: posts, accounts, keywords, index, miniprograms, ai search. 7 endpoints, $0.0200 to $0.25356 a call, a failed call is free. Use when the user asks about WeChat Search content, accounts, comments or trends, or gives a WeChat Search link, ID or account name. 通过 DataXAPI 取微信搜一搜的公开数据：帖子、公众号、关键词、index、miniprograms、ai search。7 个接口，一次 $0.0200 到 $0.25356，失败不收费。用户问到微信搜一搜的内容、账号、评论或热点，或给出微信搜一搜的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 微信搜一搜数据 API · WeChat Search data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 6 WeChat Search endpoints, $0.0200 to $0.1 a call, each at its own price (listed below). No WeChat Search account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 7 WeChat Search endpoints, $0.0200 to $0.25356 a call, each at its own price (listed below). No WeChat Search account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public WeChat Search data (微信搜一搜的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 6 WeChat Search endpoints with their prices and the questions each one answers. It was generated from catalog revision dc959672dd18e2d0.
+DataXAPI returns public WeChat Search data (微信搜一搜的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 7 WeChat Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
 
 What one call returns: `wechat.posts.search` with `query=咖啡店开业`, a recorded answer (20 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -95,6 +95,7 @@ curl -G "https://api.dataxapi.com/v1/wechat/posts/search" \
 | `wechat.index.keywords.history` | WeChat Index (微信指数) | Get a keyword's WeChat Index over the last 30 days, one figure a day. The WeChat Index is WeChat's score of attention across its search, articles, Moments and more, not a count of searches, and is not comparable with Douyin's or Xiaohongshu's; days are calendar days in China time (UTC+8). | $0.1 per call | up to 1 |
 | `wechat.keywords.related` | WeChat Search suggestions (微信搜一搜推荐词) | Get the suggestions WeChat Search lists in its search box for a keyword, in the order it lists them, about 10 at a time. The words and their places only, with no index. | $0.1 per call | up to 20 |
 | `wechat.miniprograms.search` | WeChat mini program search (微信小程序搜索) | Find WeChat mini programs for search terms through WeChat Search, the first page (about 25): name, description, icon, original ID and AppID, the owner's name and whether it is verified, how many used it lately as the platform shows it, and whether it is a mini game. | $0.1 per call | up to 40 |
+| `wechat.ai_search.get` | WeChat AI Search answers (beta) (微信搜一搜 AI 回答（测试中）) | Get WeChat AI Search answers with sources and follow-ups. Allow about 43 minutes for slow responses and submit one at a time. Options include full or mention-only screenshots. Collected while signed in. Account history may affect the answer. | $0.25356 per call; $0.02292 more for a full screenshot, only when delivered | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its page: https://dataxapi.com/apis/wechat/?ref=skills-dataxapi-wechat, one link per endpoint. To read it here, take its Markdown version, https://dataxapi.com/apis/wechat.md, which links each endpoint's.
 
