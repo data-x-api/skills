@@ -1,14 +1,14 @@
 ---
 name: dataxapi-youtube
-description: "Public YouTube data through DataXAPI: videos, posts, channels, comments, shorts. 12 endpoints, $0.0010 to $0.0020 a call, a failed call is free. Use when the user asks about YouTube content, accounts, comments or trends, or gives a YouTube link, ID or account name. 通过 DataXAPI 取YouTube的公开数据：视频、帖子、频道、评论、shorts。12 个接口，一次 $0.0010 到 $0.0020，失败不收费。用户问到YouTube的内容、账号、评论或热点，或给出YouTube的链接、编号、账号名时使用。"
+description: "Public YouTube data through DataXAPI: videos, posts, channels, comments, shorts. 12 endpoints, from $0.0010 a call, a failed call is free. Use when the user asks about YouTube content, accounts, comments or trends, or gives a YouTube link, ID or account name. 通过 DataXAPI 取YouTube的公开数据：视频、帖子、频道、评论、shorts。12 个接口，一次 $0.0010 起，失败不收费。用户问到YouTube的内容、账号、评论或热点，或给出YouTube的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # YouTube数据 API · YouTube data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 12 YouTube endpoints, $0.0010 to $0.0020 a call, each at its own price (listed below). No YouTube account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 12 YouTube endpoints, from $0.0010 a call, each at its own price (listed below). No YouTube account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public YouTube data (YouTube的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 12 YouTube endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public YouTube data (YouTube的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 12 YouTube endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `youtube.videos.transcript.get` with `id=dQw4w9WgXcQ`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

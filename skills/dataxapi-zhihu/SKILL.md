@@ -1,14 +1,14 @@
 ---
 name: dataxapi-zhihu
-description: "Public Zhihu data through DataXAPI: posts, articles, pins (想法), questions, answers, users. 19 endpoints, $0.0020 to $0.00918 a call, a failed call is free. Use when the user asks about Zhihu content, accounts, comments or trends, or gives a Zhihu link, ID or account name. 通过 DataXAPI 取知乎的公开数据：帖子、文章、想法、问题、回答、用户。19 个接口，一次 $0.0020 到 $0.00918，失败不收费。用户问到知乎的内容、账号、评论或热点，或给出知乎的链接、编号、账号名时使用。"
+description: "Public Zhihu data through DataXAPI: posts, articles, pins (想法), questions, answers, users. 19 endpoints, from $0.0020 a call, a failed call is free. Use when the user asks about Zhihu content, accounts, comments or trends, or gives a Zhihu link, ID or account name. 通过 DataXAPI 取知乎的公开数据：帖子、文章、想法、问题、回答、用户。19 个接口，一次 $0.0020 起，失败不收费。用户问到知乎的内容、账号、评论或热点，或给出知乎的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 知乎数据 API · Zhihu data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 19 Zhihu endpoints, $0.0020 to $0.00918 a call, each at its own price (listed below). No Zhihu account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 19 Zhihu endpoints, from $0.0020 a call, each at its own price (listed below). No Zhihu account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Zhihu data (知乎的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 19 Zhihu endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Zhihu data (知乎的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 19 Zhihu endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `zhihu.trends.list`, a recorded answer (30 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 

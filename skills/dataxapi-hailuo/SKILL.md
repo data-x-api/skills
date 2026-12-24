@@ -1,14 +1,14 @@
 ---
 name: dataxapi-hailuo
-description: "Public Hailuo data through DataXAPI: videos. 1 endpoints, $0.0800 to $1.2 a call, a failed call is free. Use when the user asks about Hailuo content, accounts, comments or trends, or gives a Hailuo link, ID or account name. 通过 DataXAPI 取海螺的公开数据：视频。1 个接口，一次 $0.0800 到 $1.2，失败不收费。用户问到海螺的内容、账号、评论或热点，或给出海螺的链接、编号、账号名时使用。"
+description: "Public Hailuo data through DataXAPI: videos. 1 endpoints, from $0.0800 a call, a failed call is free. Use when the user asks about Hailuo content, accounts, comments or trends, or gives a Hailuo link, ID or account name. 通过 DataXAPI 取海螺的公开数据：视频。1 个接口，一次 $0.0800 起，失败不收费。用户问到海螺的内容、账号、评论或热点，或给出海螺的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 海螺数据 API · Hailuo data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Hailuo endpoints, $0.0800 to $1.2 a call, each at its own price (listed below). No Hailuo account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Hailuo endpoints, from $0.0800 a call, each at its own price (listed below). No Hailuo account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Hailuo data (海螺的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Hailuo endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Hailuo data (海螺的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Hailuo endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `hailuo.videos.generate` with `version=h3 prompt=A blue ceramic cup on a plain white table in soft daylight. resolution=768p seconds=1`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

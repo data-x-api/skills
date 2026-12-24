@@ -1,14 +1,14 @@
 ---
 name: dataxapi-wechat-mp
-description: "Public WeChat Official Accounts data through DataXAPI: articles, accounts, comments. 10 endpoints, $0.0200 to $0.84525 a call, a failed call is free. Use when the user asks about WeChat Official Accounts content, accounts, comments or trends, or gives a WeChat Official Accounts link, ID or account name. 通过 DataXAPI 取微信公众号的公开数据：文章、公众号、评论。10 个接口，一次 $0.0200 到 $0.84525，失败不收费。用户问到微信公众号的内容、账号、评论或热点，或给出微信公众号的链接、编号、账号名时使用。"
+description: "Public WeChat Official Accounts data through DataXAPI: articles, accounts, comments. 10 endpoints, from $0.0200 a call, a failed call is free. Use when the user asks about WeChat Official Accounts content, accounts, comments or trends, or gives a WeChat Official Accounts link, ID or account name. 通过 DataXAPI 取微信公众号的公开数据：文章、公众号、评论。10 个接口，一次 $0.0200 起，失败不收费。用户问到微信公众号的内容、账号、评论或热点，或给出微信公众号的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 微信公众号数据 API · WeChat Official Accounts data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 10 WeChat Official Accounts endpoints, $0.0200 to $0.84525 a call, each at its own price (listed below). No WeChat Official Accounts account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 10 WeChat Official Accounts endpoints, from $0.0200 a call, each at its own price (listed below). No WeChat Official Accounts account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public WeChat Official Accounts data (微信公众号的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 10 WeChat Official Accounts endpoints with their prices and the questions each one answers. It was generated from catalog revision ceced48b38f71468.
+DataXAPI returns public WeChat Official Accounts data (微信公众号的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 10 WeChat Official Accounts endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `wechat_mp.accounts.articles.list` with `id=gh_13c97ab93ce8`, a recorded answer (10 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -89,7 +89,7 @@ curl -G "https://api.dataxapi.com/v1/wechat_mp/accounts/articles/list" \
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `wechat_mp.accounts.articles.list` | WeChat Official Account articles (微信公众号文章列表) | Get a page of the articles a WeChat Official Account published, newest first: title, digest, link, time published. Each also says whether it was the lead article or one below, its format and cover. The page's articles tab by default; its videos or pictures tab when asked. | $0.02 per call | up to 20 |
+| `wechat_mp.accounts.articles.list` | WeChat Official Account articles (微信公众号文章列表) | Get a page of the articles a WeChat Official Account published, newest first: title, digest, link, time published. Each also says whether it was the lead article or one below, its format and cover. The page's articles tab by default; its videos or pictures tab when asked. | $0.02 per call | up to 80 |
 | `wechat_mp.accounts.get` | WeChat Official Account profile (微信公众号资料) | Get a WeChat Official Account by its original ID: name, IP location, number of original articles, the linked Channels account, whether it is banned. | $0.02 per call | one object |
 | `wechat_mp.articles.comments.list` | WeChat Official Account article comments (微信公众号文章评论) | Get a page of the featured comments on a WeChat Official Account article by its link: text, commenter, likes, reply count, time posted, IP location, whether it is pinned. | $0.02 per call | up to 100 |
 | `wechat_mp.articles.get` | WeChat Official Account article detail (微信公众号文章详情) | Get one WeChat Official Account article by its link: title, text, time published, the account's name and IDs. It also says whether it was the lead article or one below, its format, cover, digest, byline, "read the original" link and the IP location it was posted from. | $0.02 per call | one object |

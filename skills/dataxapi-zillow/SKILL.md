@@ -1,14 +1,14 @@
 ---
 name: dataxapi-zillow
-description: "Public Zillow data through DataXAPI: listings. 2 endpoints, $0.0020 to $0.0030 a call, a failed call is free. Use when the user asks about Zillow content, accounts, comments or trends, or gives a Zillow link, ID or account name. 通过 DataXAPI 取Zillow的公开数据：listings。2 个接口，一次 $0.0020 到 $0.0030，失败不收费。用户问到Zillow的内容、账号、评论或热点，或给出Zillow的链接、编号、账号名时使用。"
+description: "Public Zillow data through DataXAPI: listings. 2 endpoints, from $0.0020 a call, a failed call is free. Use when the user asks about Zillow content, accounts, comments or trends, or gives a Zillow link, ID or account name. 通过 DataXAPI 取Zillow的公开数据：listings。2 个接口，一次 $0.0020 起，失败不收费。用户问到Zillow的内容、账号、评论或热点，或给出Zillow的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Zillow数据 API · Zillow data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 2 Zillow endpoints, $0.0020 to $0.0030 a call, each at its own price (listed below). No Zillow account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 2 Zillow endpoints, from $0.0020 a call, each at its own price (listed below). No Zillow account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Zillow data (Zillow的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 2 Zillow endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Zillow data (Zillow的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 2 Zillow endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `zillow.listings.search` with `query=Boston, MA`, a recorded answer (20 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 

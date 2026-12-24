@@ -1,14 +1,14 @@
 ---
 name: dataxapi-pixverse
-description: "Public PixVerse data through DataXAPI: videos. 1 endpoints, $0.266667 to $16 a call, a failed call is free. Use when the user asks about PixVerse content, accounts, comments or trends, or gives a PixVerse link, ID or account name. 通过 DataXAPI 取PixVerse的公开数据：视频。1 个接口，一次 $0.266667 到 $16，失败不收费。用户问到PixVerse的内容、账号、评论或热点，或给出PixVerse的链接、编号、账号名时使用。"
+description: "Public PixVerse data through DataXAPI: videos. 1 endpoints, from $0.266667 a call, a failed call is free. Use when the user asks about PixVerse content, accounts, comments or trends, or gives a PixVerse link, ID or account name. 通过 DataXAPI 取PixVerse的公开数据：视频。1 个接口，一次 $0.266667 起，失败不收费。用户问到PixVerse的内容、账号、评论或热点，或给出PixVerse的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # PixVerse数据 API · PixVerse data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 PixVerse endpoints, $0.266667 to $16 a call, each at its own price (listed below). No PixVerse account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 PixVerse endpoints, from $0.266667 a call, each at its own price (listed below). No PixVerse account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public PixVerse data (PixVerse的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 PixVerse endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public PixVerse data (PixVerse的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 PixVerse endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `pixverse.videos.generate` with `version=v7 prompt=A blue ceramic cup on a plain white table in soft daylight. resolution=480p seconds=4`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

@@ -1,14 +1,14 @@
 ---
 name: dataxapi-jd
-description: "Public JD.com data through DataXAPI: products. 4 endpoints, $0.0050 to $0.0250 a call, a failed call is free. Use when the user asks about JD.com content, accounts, comments or trends, or gives a JD.com link, ID or account name. 通过 DataXAPI 取京东的公开数据：商品。4 个接口，一次 $0.0050 到 $0.0250，失败不收费。用户问到京东的内容、账号、评论或热点，或给出京东的链接、编号、账号名时使用。"
+description: "Public JD.com data through DataXAPI: products. 4 endpoints, from $0.0050 a call, a failed call is free. Use when the user asks about JD.com content, accounts, comments or trends, or gives a JD.com link, ID or account name. 通过 DataXAPI 取京东的公开数据：商品。4 个接口，一次 $0.0050 起，失败不收费。用户问到京东的内容、账号、评论或热点，或给出京东的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 京东数据 API · JD.com data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 4 JD.com endpoints, $0.0050 to $0.0250 a call, each at its own price (listed below). No JD.com account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 4 JD.com endpoints, from $0.0050 a call, each at its own price (listed below). No JD.com account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public JD.com data (京东的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 4 JD.com endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public JD.com data (京东的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 4 JD.com endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `jd.products.get` with `id=100372418110`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

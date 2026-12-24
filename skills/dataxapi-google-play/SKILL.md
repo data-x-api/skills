@@ -1,14 +1,14 @@
 ---
 name: dataxapi-google-play
-description: "Public Google Play data through DataXAPI: apps. 3 endpoints, $0.0009 to $0.0030 a call, a failed call is free. Use when the user asks about Google Play content, accounts, comments or trends, or gives a Google Play link, ID or account name. 通过 DataXAPI 取Google Play的公开数据：apps。3 个接口，一次 $0.0009 到 $0.0030，失败不收费。用户问到Google Play的内容、账号、评论或热点，或给出Google Play的链接、编号、账号名时使用。"
+description: "Public Google Play data through DataXAPI: apps. 3 endpoints, from $0.0009 a call, a failed call is free. Use when the user asks about Google Play content, accounts, comments or trends, or gives a Google Play link, ID or account name. 通过 DataXAPI 取Google Play的公开数据：apps。3 个接口，一次 $0.0009 起，失败不收费。用户问到Google Play的内容、账号、评论或热点，或给出Google Play的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Google Play数据 API · Google Play data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 Google Play endpoints, $0.0009 to $0.0030 a call, each at its own price (listed below). No Google Play account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 Google Play endpoints, from $0.0009 a call, each at its own price (listed below). No Google Play account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Google Play data (Google Play的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 Google Play endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Google Play data (Google Play的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 Google Play endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `google_play.apps.get` with `id=com.android.chrome region=us`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

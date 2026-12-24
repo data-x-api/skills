@@ -1,14 +1,14 @@
 ---
 name: dataxapi-alibaba-1688
-description: "Public 1688 data through DataXAPI: products. 4 endpoints, $0.0020 to $0.0150 a call, a failed call is free. Use when the user asks about 1688 content, accounts, comments or trends, or gives a 1688 link, ID or account name. 通过 DataXAPI 取1688的公开数据：商品。4 个接口，一次 $0.0020 到 $0.0150，失败不收费。用户问到1688的内容、账号、评论或热点，或给出1688的链接、编号、账号名时使用。"
+description: "Public 1688 data through DataXAPI: products. 4 endpoints, from $0.0020 a call, a failed call is free. Use when the user asks about 1688 content, accounts, comments or trends, or gives a 1688 link, ID or account name. 通过 DataXAPI 取1688的公开数据：商品。4 个接口，一次 $0.0020 起，失败不收费。用户问到1688的内容、账号、评论或热点，或给出1688的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 1688数据 API · 1688 data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 4 1688 endpoints, $0.0020 to $0.0150 a call, each at its own price (listed below). No 1688 account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 4 1688 endpoints, from $0.0020 a call, each at its own price (listed below). No 1688 account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public 1688 data (1688的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 4 1688 endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public 1688 data (1688的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 4 1688 endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `alibaba_1688.products.get` with `id=802770001495 view=full`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

@@ -1,14 +1,14 @@
 ---
 name: dataxapi-xiaohongshu
-description: "Public Xiaohongshu (RedNote) data through DataXAPI: videos, notes, images, topics, users, comments, PGY, Xiaohongshu Shop. 37 endpoints, $0.0200 to $0.25356 a call, a failed call is free. Use when the user asks about Xiaohongshu (RedNote) content, accounts, comments or trends, or gives a Xiaohongshu (RedNote) link, ID or account name. 通过 DataXAPI 取小红书的公开数据：视频、笔记、图片、话题、用户、评论、蒲公英、小红书商城。37 个接口，一次 $0.0200 到 $0.25356，失败不收费。用户问到小红书的内容、账号、评论或热点，或给出小红书的链接、编号、账号名时使用。"
+description: "Public Xiaohongshu (RedNote) data through DataXAPI: videos, notes, images, topics, users, comments, PGY, Xiaohongshu Shop. 37 endpoints, from $0.0200 a call, a failed call is free. Use when the user asks about Xiaohongshu (RedNote) content, accounts, comments or trends, or gives a Xiaohongshu (RedNote) link, ID or account name. 通过 DataXAPI 取小红书的公开数据：视频、笔记、图片、话题、用户、评论、蒲公英、小红书商城。37 个接口，一次 $0.0200 起，失败不收费。用户问到小红书的内容、账号、评论或热点，或给出小红书的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 小红书数据 API · Xiaohongshu (RedNote) data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 37 Xiaohongshu (RedNote) endpoints, $0.0200 to $0.25356 a call, each at its own price (listed below). No Xiaohongshu (RedNote) account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 37 Xiaohongshu (RedNote) endpoints, from $0.0200 a call, each at its own price (listed below). No Xiaohongshu (RedNote) account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Xiaohongshu (RedNote) data (小红书的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 37 Xiaohongshu (RedNote) endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Xiaohongshu (RedNote) data (小红书的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 37 Xiaohongshu (RedNote) endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `xiaohongshu.notes.search` with `query=咖啡`, a recorded answer (15 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 

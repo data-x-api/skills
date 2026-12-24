@@ -8,9 +8,9 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Walmart endpoints, $0.0030 a call, each at its own price (listed below). No Walmart account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Walmart data (沃尔玛的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Walmart endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Walmart data (沃尔玛的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Walmart endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
-What one call returns: `walmart.products.search` with `query=wireless mouse`, a recorded answer (20 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
+What one call returns: `walmart.products.search` with `query=wireless mouse`, a recorded answer (47 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
 ```json
 {
@@ -20,19 +20,23 @@ What one call returns: `walmart.products.search` with `query=wireless mouse`, a 
         "id": "1434656856297470",
         "url": "https://www.dataxapi.com/examples/1434656856297470",
         "title": "Wireless mouse with carrying case",
-        "price": "9.88",
+        "price": "12.99",
         "currency": "USD",
         "images": [
           "https://images.dataxapi.com/examples/f3fd26f47fdd75cf.jpg"
         ],
+        "rating": 4.6,
         "metrics": {
-          "reviews": 6690
+          "reviews": 2082
+        },
+        "shop": {
+          "name": "Summit Gear Shop"
         }
       }
     ]
   },
   "page": {
-    "returned": 20,
+    "returned": 47,
     "has_more": false,
     "next_cursor": null
   },
@@ -80,7 +84,7 @@ curl -G "https://api.dataxapi.com/v1/walmart/products/search" \
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `walmart.products.search` | Walmart product search (沃尔玛商品搜索) | Search Walmart US by keyword: title, price, review count, images and item ID, up to 40 products a call. | $0.003 per call | up to 40 |
+| `walmart.products.search` | Walmart product search (沃尔玛商品搜索) | Search Walmart US by keyword: title, current and original price, rating, review count, seller, image and item ID, about 40 products a call. | $0.003 per call | up to 60 |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
@@ -88,7 +92,7 @@ Each endpoint's whole contract (parameters, fields, a recorded response) is its 
 
 ## Paging and money
 
-- One call returns one page (20 items on a typical page here). `page.next_cursor` is passed back as `cursor` for the next page; each page is a new call, charged again. Page only when the task needs more.
+- One call returns one page (40 items on a typical page here). `page.next_cursor` is passed back as `cursor` for the next page; each page is a new call, charged again. Page only when the task needs more.
 - Reading on in a result that was cut (`read_more`, `dataxapi more`) is free for 24 hours.
 - Tell the user the price before calls that add up, and cap them: `max_price` (MCP), `--max-price` (command line), `X-Max-Price` (REST).
 - On `insufficient_balance` or `key_budget_exceeded` stop and tell the user. Never retry `not_found`.

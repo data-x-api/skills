@@ -1,14 +1,14 @@
 ---
 name: dataxapi-naver
-description: "Public Naver data through DataXAPI: ai briefing, ai tab, full, results. 5 endpoints, $0.00108 to $0.00564 a call, a failed call is free. Use when the user asks about Naver content, accounts, comments or trends, or gives a Naver link, ID or account name. 通过 DataXAPI 取Naver的公开数据：ai briefing、ai tab、full、results。5 个接口，一次 $0.00108 到 $0.00564，失败不收费。用户问到Naver的内容、账号、评论或热点，或给出Naver的链接、编号、账号名时使用。"
+description: "Public Naver data through DataXAPI: ai briefing, ai tab, full, results. 5 endpoints, from $0.00108 a call, a failed call is free. Use when the user asks about Naver content, accounts, comments or trends, or gives a Naver link, ID or account name. 通过 DataXAPI 取Naver的公开数据：ai briefing、ai tab、full、results。5 个接口，一次 $0.00108 起，失败不收费。用户问到Naver的内容、账号、评论或热点，或给出Naver的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Naver数据 API · Naver data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 5 Naver endpoints, $0.00108 to $0.00564 a call, each at its own price (listed below). No Naver account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 5 Naver endpoints, from $0.00108 a call, each at its own price (listed below). No Naver account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Naver data (Naver的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 5 Naver endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Naver data (Naver的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 5 Naver endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `naver.ai_briefing.get` with `prompt=What is the best CRM software for small businesses?`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

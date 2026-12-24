@@ -1,14 +1,14 @@
 ---
 name: dataxapi-deepseek
-description: "Public DeepSeek data through DataXAPI: answers, app, web. 3 endpoints, $0.00768 to $0.02652 a call, a failed call is free. Use when the user asks about DeepSeek content, accounts, comments or trends, or gives a DeepSeek link, ID or account name. 通过 DataXAPI 取DeepSeek的公开数据：回答、app、web。3 个接口，一次 $0.00768 到 $0.02652，失败不收费。用户问到DeepSeek的内容、账号、评论或热点，或给出DeepSeek的链接、编号、账号名时使用。"
+description: "Public DeepSeek data through DataXAPI: answers, app, web. 3 endpoints, from $0.00768 a call, a failed call is free. Use when the user asks about DeepSeek content, accounts, comments or trends, or gives a DeepSeek link, ID or account name. 通过 DataXAPI 取DeepSeek的公开数据：回答、app、web。3 个接口，一次 $0.00768 起，失败不收费。用户问到DeepSeek的内容、账号、评论或热点，或给出DeepSeek的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # DeepSeek数据 API · DeepSeek data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 DeepSeek endpoints, $0.00768 to $0.02652 a call, each at its own price (listed below). No DeepSeek account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 DeepSeek endpoints, from $0.00768 a call, each at its own price (listed below). No DeepSeek account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public DeepSeek data (DeepSeek的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 DeepSeek endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public DeepSeek data (DeepSeek的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 DeepSeek endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `deepseek.answers.get` with `prompt=适合小户型的扫地机器人推荐哪款？`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

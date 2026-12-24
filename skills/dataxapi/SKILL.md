@@ -31,7 +31,7 @@ What one call returns: `douyin.comments.replies.list` with `id=76556603699266035
         },
         "post_id": "7235042234252823683",
         "parent_id": "7808984148800124107",
-        "root_id": "7288185174927937448"
+        "root_id": "7808984148800124107"
       }
     ]
   },
@@ -50,7 +50,7 @@ What one call returns: `douyin.comments.replies.list` with `id=76556603699266035
 }
 ```
 
-Capability IDs read `platform.resource.action`, for example `douyin.comments.replies.list`. Platforms: upwork, app_store, google_play, trustpilot, yelp, company, airbnb, tripadvisor, similarweb, seo, glassdoor, indeed, zillow, alibaba, alibaba_1688, aliexpress, amazon, ebay, dewu, etsy, jd, shopee, shopify, taobao, temu, walmart, xianyu, douyin, kuaishou, xiaohongshu, x, youtube, wechat, wechat_mp, wechat_channels, telegram, facebook, linkedin, threads, reddit, zhihu, tiktok, instagram, bilibili, weibo, pinterest, meta, google, gpt_image, nano_banana, seedream, seedance, wan, hailuo, pixverse, kling, grok, kimi, spark, bing_cn, chatgpt, gemini, perplexity, deepseek, qwen, ernie, doubao, copilot, claude, yuanbao, meta_ai, bing, yahoo, ai_search, naver, zhipu, metaso, afu, quark, google_search, duckduckgo, brave, baidu, web, google_maps, douban, hongguo, tieba, toutiao. This skill was generated from catalog revision 973ccc0e2a65106f: 493 capabilities.
+Capability IDs read `platform.resource.action`, for example `douyin.comments.replies.list`. Platforms: upwork, app_store, google_play, trustpilot, yelp, company, airbnb, tripadvisor, similarweb, seo, glassdoor, indeed, zillow, alibaba, alibaba_1688, aliexpress, amazon, ebay, dewu, etsy, jd, shopee, shopify, taobao, temu, walmart, xianyu, douyin, kuaishou, xiaohongshu, x, youtube, wechat, wechat_mp, wechat_channels, telegram, facebook, linkedin, threads, reddit, zhihu, tiktok, instagram, bilibili, weibo, pinterest, meta, google, gpt_image, nano_banana, seedream, seedance, wan, hailuo, pixverse, kling, grok, kimi, spark, bing_cn, chatgpt, gemini, perplexity, deepseek, qwen, ernie, doubao, copilot, claude, yuanbao, meta_ai, bing, yahoo, ai_search, naver, zhipu, metaso, afu, quark, google_search, duckduckgo, brave, baidu, web, google_maps, douban, hongguo, tieba, toutiao. This skill was generated from catalog revision 3e91a9267e4d952f: 493 capabilities.
 
 ## The three steps
 

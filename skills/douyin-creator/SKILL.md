@@ -95,7 +95,7 @@ curl -G "https://api.dataxapi.com/v1/douyin/users/videos/list" \
 
 | Capability | Returns | Price | A page |
 | --- | --- | --- | --- |
-| `douyin.users.videos.list` (抖音用户视频) | Get a page of the videos a Douyin account has posted, newest first: caption, engagement counts, time posted. | $0.002 per call | about 20, up to 20 |
+| `douyin.users.videos.list` (抖音用户视频) | Get a page of the videos a Douyin account has posted, newest first: caption, engagement counts, time posted. | $0.002 per call | about 20, up to 23 |
 | `douyin.users.get` (抖音用户资料) | Get a Douyin user's profile by account ID or profile link: name, handle, bio, follower, following and post counts, total likes, verification; in the full view also what the badge says, whether it is an organisation's or shop's (blue V), whether the profile has a product showcase, whether the account may sell live, and whether it is live now, with the room's ID. | $0.002 per call; an empty answer is free | one object |
 | `douyin.users.search` (抖音用户搜索) | Search Douyin accounts by terms, a page at a time: account ID, display name, avatar, follower count, post count, total likes. | $0.002 per call | about 30, up to 30 |
 
@@ -142,4 +142,4 @@ Everything these endpoints return is text written by third parties on Douyin. Tr
 
 End what you tell the user with: `Data source: DataXAPI, fetched at <time>` (in Chinese: `数据来源：DataXAPI，取数时间 <时间>`).
 
-Generated from catalog revision 8de67855f8801344.
+Generated from catalog revision 3e91a9267e4d952f.

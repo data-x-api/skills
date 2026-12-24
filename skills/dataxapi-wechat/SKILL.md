@@ -1,14 +1,14 @@
 ---
 name: dataxapi-wechat
-description: "Public WeChat Search data through DataXAPI: posts, accounts, keywords, index, miniprograms, ai search. 7 endpoints, $0.0200 to $0.25356 a call, a failed call is free. Use when the user asks about WeChat Search content, accounts, comments or trends, or gives a WeChat Search link, ID or account name. 通过 DataXAPI 取微信搜一搜的公开数据：帖子、公众号、关键词、index、miniprograms、ai search。7 个接口，一次 $0.0200 到 $0.25356，失败不收费。用户问到微信搜一搜的内容、账号、评论或热点，或给出微信搜一搜的链接、编号、账号名时使用。"
+description: "Public WeChat Search data through DataXAPI: posts, accounts, keywords, index, miniprograms, ai search. 7 endpoints, from $0.0200 a call, a failed call is free. Use when the user asks about WeChat Search content, accounts, comments or trends, or gives a WeChat Search link, ID or account name. 通过 DataXAPI 取微信搜一搜的公开数据：帖子、公众号、关键词、index、miniprograms、ai search。7 个接口，一次 $0.0200 起，失败不收费。用户问到微信搜一搜的内容、账号、评论或热点，或给出微信搜一搜的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 微信搜一搜数据 API · WeChat Search data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 7 WeChat Search endpoints, $0.0200 to $0.25356 a call, each at its own price (listed below). No WeChat Search account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 7 WeChat Search endpoints, from $0.0200 a call, each at its own price (listed below). No WeChat Search account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public WeChat Search data (微信搜一搜的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 7 WeChat Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public WeChat Search data (微信搜一搜的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 7 WeChat Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `wechat.posts.search` with `query=咖啡店开业`, a recorded answer (20 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -89,7 +89,7 @@ curl -G "https://api.dataxapi.com/v1/wechat/posts/search" \
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `wechat.posts.search` | WeChat Search articles and videos (微信搜一搜综合搜索) | Get a page of WeChat Search results for search terms: Official Account articles and Channels videos mixed, each saying in type whether it is an article or a video; by relevance, newest or hottest, filtered by time posted, or articles only or videos only: title or description, the source account's name, time published, an article's link (with a band of reads on some), a video's likes and saves. WeChat Search gives no account ID. | $0.02 per call | up to 30 |
+| `wechat.posts.search` | WeChat Search articles and videos (微信搜一搜综合搜索) | Get a page of WeChat Search results for search terms: Official Account articles and Channels videos mixed, each saying in type whether it is an article or a video; by relevance, newest or hottest, filtered by time posted, or articles only or videos only: title or description, the source account's name, time published, an article's link (with a band of reads on some), a video's likes and saves. WeChat Search gives no account ID. | $0.02 per call | up to 40 |
 | `wechat.backup.posts.search` | WeChat Search articles and videos (backup) (微信搜一搜综合搜索（备用版）) | The backup of wechat.posts.search: the same parameters and result, priced on its own. Videos come without saves. | $0.1 per call | up to 30 |
 | `wechat.accounts.search` | WeChat Official Account live search (微信公众号实时查找) | Find WeChat Official Accounts and service accounts for search terms through WeChat Search, closest first, possibly followed by less related ones: original ID, WeChat ID, name, bio, avatar, whether verified, owner, number of original articles. Charged per call; no followers or reads, for estimates of those use wechat_mp.accounts.search. | $0.02 per call | up to 14 |
 | `wechat.index.keywords.history` | WeChat Index (微信指数) | Get a keyword's WeChat Index over the last 30 days, one figure a day. The WeChat Index is WeChat's score of attention across its search, articles, Moments and more, not a count of searches, and is not comparable with Douyin's or Xiaohongshu's; days are calendar days in China time (UTC+8). | $0.1 per call | up to 1 |

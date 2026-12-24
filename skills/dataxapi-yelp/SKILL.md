@@ -8,9 +8,9 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Yelp endpoints, $0.0003 a call, each at its own price (listed below). No Yelp account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Yelp data (Yelp的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Yelp endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Yelp data (Yelp的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Yelp endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
-What one call returns: `yelp.places.reviews.list` with `id=PZQ0T6tmCzUIdC_Sr7Y_Yw`, a recorded answer (10 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
+What one call returns: `yelp.places.reviews.list` with `id=qsvPv_kG54edl-pOF9mDbA`, a recorded answer (10 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
 ```json
 {
@@ -52,20 +52,20 @@ When the question is not one of these, run `find` (or `dataxapi find`) with the 
 **Command line** (`npm install -g dataxapi`, or `npx dataxapi`), with the key in `$DATAXAPI_API_KEY` (never print it, log it or put it in an address):
 
 ```bash
-dataxapi call yelp.places.reviews.list id=PZQ0T6tmCzUIdC_Sr7Y_Yw --max-price 0.0003
+dataxapi call yelp.places.reviews.list id=qsvPv_kG54edl-pOF9mDbA --max-price 0.0003
 ```
 
 **MCP.** Server `https://api.dataxapi.com/mcp`, header `Authorization: Bearer <key>`. Tools: `find` (with `platform: "yelp"` it lists this platform's endpoints), `describe` (parameters and price), `call`, `read_more` (free), `account` (balance). Setting the server up: https://dataxapi.com/agents.md
 
 ```json
-{"capability":"yelp.places.reviews.list","id":"PZQ0T6tmCzUIdC_Sr7Y_Yw","max_price":"0.0003"}
+{"capability":"yelp.places.reviews.list","id":"qsvPv_kG54edl-pOF9mDbA","max_price":"0.0003"}
 ```
 
 **REST:**
 
 ```bash
 curl -G "https://api.dataxapi.com/v1/yelp/places/reviews/list" \
-  --data-urlencode "id=PZQ0T6tmCzUIdC_Sr7Y_Yw" \
+  --data-urlencode "id=qsvPv_kG54edl-pOF9mDbA" \
   -H "Authorization: Bearer $DATAXAPI_API_KEY"
 ```
 

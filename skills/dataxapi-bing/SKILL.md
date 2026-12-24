@@ -1,14 +1,14 @@
 ---
 name: dataxapi-bing
-description: "Public Bing data through DataXAPI: copilot search, full. 3 endpoints, $0.00156 to $0.00564 a call, a failed call is free. Use when the user asks about Bing content, accounts, comments or trends, or gives a Bing link, ID or account name. 通过 DataXAPI 取必应的公开数据：copilot search、full。3 个接口，一次 $0.00156 到 $0.00564，失败不收费。用户问到必应的内容、账号、评论或热点，或给出必应的链接、编号、账号名时使用。"
+description: "Public Bing data through DataXAPI: copilot search, full. 3 endpoints, from $0.00156 a call, a failed call is free. Use when the user asks about Bing content, accounts, comments or trends, or gives a Bing link, ID or account name. 通过 DataXAPI 取必应的公开数据：copilot search、full。3 个接口，一次 $0.00156 起，失败不收费。用户问到必应的内容、账号、评论或热点，或给出必应的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 必应数据 API · Bing data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 Bing endpoints, $0.00156 to $0.00564 a call, each at its own price (listed below). No Bing account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 Bing endpoints, from $0.00156 a call, each at its own price (listed below). No Bing account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Bing data (必应的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 Bing endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Bing data (必应的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 Bing endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `bing.copilot_search.get` with `prompt=What is the best CRM software for small businesses?`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

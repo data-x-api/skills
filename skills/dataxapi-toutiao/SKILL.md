@@ -1,14 +1,14 @@
 ---
 name: dataxapi-toutiao
-description: "Public Toutiao data through DataXAPI: posts, users, comments, trends. 7 endpoints, $0.0020 to $0.0300 a call, a failed call is free. Use when the user asks about Toutiao content, accounts, comments or trends, or gives a Toutiao link, ID or account name. 通过 DataXAPI 取今日头条的公开数据：帖子、用户、评论、热榜。7 个接口，一次 $0.0020 到 $0.0300，失败不收费。用户问到今日头条的内容、账号、评论或热点，或给出今日头条的链接、编号、账号名时使用。"
+description: "Public Toutiao data through DataXAPI: posts, users, comments, trends. 7 endpoints, from $0.0020 a call, a failed call is free. Use when the user asks about Toutiao content, accounts, comments or trends, or gives a Toutiao link, ID or account name. 通过 DataXAPI 取今日头条的公开数据：帖子、用户、评论、热榜。7 个接口，一次 $0.0020 起，失败不收费。用户问到今日头条的内容、账号、评论或热点，或给出今日头条的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 今日头条数据 API · Toutiao data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 7 Toutiao endpoints, $0.0020 to $0.0300 a call, each at its own price (listed below). No Toutiao account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 7 Toutiao endpoints, from $0.0020 a call, each at its own price (listed below). No Toutiao account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Toutiao data (今日头条的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 7 Toutiao endpoints with their prices and the questions each one answers. It was generated from catalog revision eae222991b12bc68.
+DataXAPI returns public Toutiao data (今日头条的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 7 Toutiao endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `toutiao.trends.list`, a recorded answer (50 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 

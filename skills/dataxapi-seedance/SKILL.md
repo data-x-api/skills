@@ -1,14 +1,14 @@
 ---
 name: dataxapi-seedance
-description: "Public Seedance data through DataXAPI: videos. 1 endpoints, $1.01088 to $30.3264 a call, a failed call is free. Use when the user asks about Seedance content, accounts, comments or trends, or gives a Seedance link, ID or account name. 通过 DataXAPI 取即梦视频的公开数据：视频。1 个接口，一次 $1.01088 到 $30.3264，失败不收费。用户问到即梦视频的内容、账号、评论或热点，或给出即梦视频的链接、编号、账号名时使用。"
+description: "Public Seedance data through DataXAPI: videos. 1 endpoints, from $1.01088 a call, a failed call is free. Use when the user asks about Seedance content, accounts, comments or trends, or gives a Seedance link, ID or account name. 通过 DataXAPI 取即梦视频的公开数据：视频。1 个接口，一次 $1.01088 起，失败不收费。用户问到即梦视频的内容、账号、评论或热点，或给出即梦视频的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 即梦视频数据 API · Seedance data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Seedance endpoints, $1.01088 to $30.3264 a call, each at its own price (listed below). No Seedance account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Seedance endpoints, from $1.01088 a call, each at its own price (listed below). No Seedance account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Seedance data (即梦视频的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Seedance endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Seedance data (即梦视频的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Seedance endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `seedance.videos.generate` with `version=2_6 prompt=A blue ceramic cup on a plain white table in soft daylight. resolution=720p seconds=4`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

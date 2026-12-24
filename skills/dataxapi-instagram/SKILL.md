@@ -1,14 +1,14 @@
 ---
 name: dataxapi-instagram
-description: "Public Instagram data through DataXAPI: posts, hashtags, users, comments, reels, locations. 21 endpoints, $0.0011 to $0.0230 a call, a failed call is free. Use when the user asks about Instagram content, accounts, comments or trends, or gives a Instagram link, ID or account name. 通过 DataXAPI 取Instagram的公开数据：帖子、话题、用户、评论、reels、locations。21 个接口，一次 $0.0011 到 $0.0230，失败不收费。用户问到Instagram的内容、账号、评论或热点，或给出Instagram的链接、编号、账号名时使用。"
+description: "Public Instagram data through DataXAPI: posts, hashtags, users, comments, reels, locations. 21 endpoints, from $0.0011 a call, a failed call is free. Use when the user asks about Instagram content, accounts, comments or trends, or gives a Instagram link, ID or account name. 通过 DataXAPI 取Instagram的公开数据：帖子、话题、用户、评论、reels、locations。21 个接口，一次 $0.0011 起，失败不收费。用户问到Instagram的内容、账号、评论或热点，或给出Instagram的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Instagram数据 API · Instagram data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 21 Instagram endpoints, $0.0011 to $0.0230 a call, each at its own price (listed below). No Instagram account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 21 Instagram endpoints, from $0.0011 a call, each at its own price (listed below). No Instagram account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Instagram data (Instagram的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 21 Instagram endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Instagram data (Instagram的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 21 Instagram endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `instagram.users.get` with `username=nasa`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -84,7 +84,7 @@ curl -G "https://api.dataxapi.com/v1/instagram/users/get" \
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
 | `instagram.comments.replies.list` | Instagram comment replies (Instagram 评论回复) | Get a page of the replies to an Instagram comment, by the comment's ID and its post's shortcode: text, replier, time posted. | $0.002 per call | up to 15 |
-| `instagram.hashtags.posts.list` | Instagram hashtag posts (Instagram 话题帖子) | Get a page of the newest Instagram posts under a hashtag, by its name, about 33 a page: caption, author's ID, like and comment counts, time posted, image. | $0.002 per call | up to 35 |
+| `instagram.hashtags.posts.list` | Instagram hashtag posts (Instagram 话题帖子) | Get a page of the Instagram posts under a hashtag, by its name, about 15 a page, new posts and earlier popular ones together: caption, author's ID, like and comment counts, time posted, image. | $0.002 per call | up to 35 |
 | `instagram.posts.comments.list` | Instagram post comments (Instagram 帖子评论) | Get a page of comments on an Instagram post or reel by shortcode or link, about 15 a page, newest first: text, commenter, likes, time posted. | $0.002 per call | up to 15 |
 | `instagram.posts.get` | Instagram post detail (Instagram 帖子详情) | Get one Instagram post or reel by shortcode or link: caption, author, like, comment and play counts, and image and video addresses. | $0.002 per call | one object |
 | `instagram.posts.transcript.get` | Instagram video transcript (Instagram 视频字幕) | Get what is said in an Instagram reel or video post by shortcode or link, as one text; videos up to two minutes long. | $0.002 per call | one object |

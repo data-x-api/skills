@@ -1,14 +1,14 @@
 ---
 name: dataxapi-app-store
-description: "Public App Store data through DataXAPI: apps. 3 endpoints, $0.0009 to $0.0030 a call, a failed call is free. Use when the user asks about App Store content, accounts, comments or trends, or gives a App Store link, ID or account name. 通过 DataXAPI 取App Store的公开数据：apps。3 个接口，一次 $0.0009 到 $0.0030，失败不收费。用户问到App Store的内容、账号、评论或热点，或给出App Store的链接、编号、账号名时使用。"
+description: "Public App Store data through DataXAPI: apps. 3 endpoints, from $0.0009 a call, a failed call is free. Use when the user asks about App Store content, accounts, comments or trends, or gives a App Store link, ID or account name. 通过 DataXAPI 取App Store的公开数据：apps。3 个接口，一次 $0.0009 起，失败不收费。用户问到App Store的内容、账号、评论或热点，或给出App Store的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # App Store数据 API · App Store data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 App Store endpoints, $0.0009 to $0.0030 a call, each at its own price (listed below). No App Store account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 App Store endpoints, from $0.0009 a call, each at its own price (listed below). No App Store account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public App Store data (App Store的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 App Store endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public App Store data (App Store的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 App Store endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `app_store.apps.get` with `id=310633997 region=us`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 

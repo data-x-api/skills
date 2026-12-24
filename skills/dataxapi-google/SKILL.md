@@ -1,14 +1,14 @@
 ---
 name: dataxapi-google
-description: "Public Google Ads data through DataXAPI: ad library, advertisers, domains. 5 endpoints, $0.0020 to $0.0030 a call, a failed call is free. Use when the user asks about Google Ads content, accounts, comments or trends, or gives a Google Ads link, ID or account name. 通过 DataXAPI 取Google 广告的公开数据：广告库、广告主、domains。5 个接口，一次 $0.0020 到 $0.0030，失败不收费。用户问到Google 广告的内容、账号、评论或热点，或给出Google 广告的链接、编号、账号名时使用。"
+description: "Public Google Ads data through DataXAPI: ad library, advertisers, domains. 5 endpoints, from $0.0020 a call, a failed call is free. Use when the user asks about Google Ads content, accounts, comments or trends, or gives a Google Ads link, ID or account name. 通过 DataXAPI 取Google 广告的公开数据：广告库、广告主、domains。5 个接口，一次 $0.0020 起，失败不收费。用户问到Google 广告的内容、账号、评论或热点，或给出Google 广告的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Google 广告数据 API · Google Ads data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 5 Google Ads endpoints, $0.0020 to $0.0030 a call, each at its own price (listed below). No Google Ads account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 5 Google Ads endpoints, from $0.0020 a call, each at its own price (listed below). No Google Ads account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Google Ads data (Google 广告的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 5 Google Ads endpoints with their prices and the questions each one answers. It was generated from catalog revision 0440afb9812c0ce9.
+DataXAPI returns public Google Ads data (Google 广告的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 5 Google Ads endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `google.advertisers.ads.list` with `id=AR16735076323512287233`, a recorded answer (40 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 

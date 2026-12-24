@@ -1,14 +1,14 @@
 ---
 name: dataxapi-ai-search
-description: "Public AI prompt volume data through DataXAPI: keywords. 1 endpoints, $0.0180 to $0.198 a call, a failed call is free. Use when the user asks about AI prompt volume content, accounts, comments or trends, or gives a AI prompt volume link, ID or account name. 通过 DataXAPI 取AI 提问量的公开数据：关键词。1 个接口，一次 $0.0180 到 $0.198，失败不收费。用户问到AI 提问量的内容、账号、评论或热点，或给出AI 提问量的链接、编号、账号名时使用。"
+description: "Public AI prompt volume data through DataXAPI: keywords. 1 endpoints, from $0.0180 a call, a failed call is free. Use when the user asks about AI prompt volume content, accounts, comments or trends, or gives a AI prompt volume link, ID or account name. 通过 DataXAPI 取AI 提问量的公开数据：关键词。1 个接口，一次 $0.0180 起，失败不收费。用户问到AI 提问量的内容、账号、评论或热点，或给出AI 提问量的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # AI 提问量数据 API · AI prompt volume data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 AI prompt volume endpoints, $0.0180 to $0.198 a call, each at its own price (listed below). No AI prompt volume account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 AI prompt volume endpoints, from $0.0180 a call, each at its own price (listed below). No AI prompt volume account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public AI prompt volume data (AI 提问量的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 AI prompt volume endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public AI prompt volume data (AI 提问量的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 AI prompt volume endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `ai_search.keywords.volume.get` with `keywords=coffee grinder`, a recorded answer (1 item came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 

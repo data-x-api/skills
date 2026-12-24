@@ -1,14 +1,14 @@
 ---
 name: dataxapi-web
-description: "Public Web data through DataXAPI: pages, html, urls, results, screenshots. 6 endpoints, $0.0015 to $0.00234 a call, a failed call is free. Use when the user asks about Web content, accounts, comments or trends, or gives a Web link, ID or account name. 通过 DataXAPI 取网页的公开数据：主页、html、urls、results、screenshots。6 个接口，一次 $0.0015 到 $0.00234，失败不收费。用户问到网页的内容、账号、评论或热点，或给出网页的链接、编号、账号名时使用。"
+description: "Public Web data through DataXAPI: pages, html, urls, results, screenshots. 6 endpoints, from $0.0015 a call, a failed call is free. Use when the user asks about Web content, accounts, comments or trends, or gives a Web link, ID or account name. 通过 DataXAPI 取网页的公开数据：主页、html、urls、results、screenshots。6 个接口，一次 $0.0015 起，失败不收费。用户问到网页的内容、账号、评论或热点，或给出网页的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 网页数据 API · Web data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 6 Web endpoints, $0.0015 to $0.00234 a call, each at its own price (listed below). No Web account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 6 Web endpoints, from $0.0015 a call, each at its own price (listed below). No Web account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Web data (网页的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 6 Web endpoints with their prices and the questions each one answers. It was generated from catalog revision 973ccc0e2a65106f.
+DataXAPI returns public Web data (网页的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 6 Web endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `web.pages.get` with `url=https://example.org/`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
