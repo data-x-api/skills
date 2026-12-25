@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 13 Reddit endpoints, from $0.0008 a call, each at its own price (listed below). No Reddit account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Reddit data (Reddit的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 13 Reddit endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public Reddit data (Reddit的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 13 Reddit endpoints with their prices and the questions each one answers. It was generated from catalog revision 2ab257e9aaf88344.
 
 What one call returns: `reddit.posts.search` with `query=saturn rings`, a recorded answer (7 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -99,7 +99,7 @@ curl -G "https://api.dataxapi.com/v1/reddit/posts/search" \
 | --- | --- | --- | --- | --- |
 | `reddit.posts.comments.list` | Reddit post comments (Reddit 帖子评论) | Get a page of comments on a Reddit post by ID or link: text, commenter, score, reply count, time posted, with the first levels of replies. | $0.002 per call | up to 200 |
 | `reddit.posts.get` | Reddit post detail (Reddit 帖子详情) | Get one Reddit post by ID or link: title, text, author, community, score, comment count. | $0.002 per call | one object |
-| `reddit.posts.search` | Reddit post search (Reddit 帖子搜索) | Get a page of Reddit posts matching a search, by relevance, newest or top score, optionally within a period. | $0.002 per call | up to 25 |
+| `reddit.posts.search` | Reddit post search (Reddit 帖子搜索) | Get a page of Reddit posts matching a search, by relevance, newest or top score, optionally within a period. | $0.002 per call | up to 40 |
 | `reddit.posts.trending` | Reddit popular posts (Reddit 热门帖子) | Get a page of the posts on Reddit's Popular feed: title, text, author, community, score, comment count. | $0.002 per call | up to 25 |
 | `reddit.subreddits.posts.list` | Reddit community posts (Reddit 社区帖子) | Get a page of the posts of a Reddit community by its name, hot, newest or top score first. Top score is of the last day unless window asks for the last week, month or year, or all time. | $0.002 per call | up to 25 |
 | `reddit.trends.list` | Reddit trending searches (Reddit 趋势搜索词) | Get the searches trending on Reddit today, ranked in the order the platform lists them. | $0.002 per call | up to 20 |

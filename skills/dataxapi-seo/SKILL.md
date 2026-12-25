@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 4 SEO data endpoints, from $0.0055 a call, each at its own price (listed below). No SEO data account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public SEO data data (SEO 数据的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 4 SEO data endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public SEO data data (SEO 数据的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 4 SEO data endpoints with their prices and the questions each one answers. It was generated from catalog revision 2ab257e9aaf88344.
 
 What one call returns: `seo.domains.metrics` with `domain=example.org`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -70,7 +70,7 @@ curl -G "https://api.dataxapi.com/v1/seo/domains/metrics" \
 | --- | --- | --- | --- | --- |
 | `seo.domains.metrics` | Domain rating and organic traffic (域名权重与自然流量) | Look up a domain's rating (DR), monthly organic traffic, traffic value, backlinks and referring domains in one call. | $0.0075 per call | one object |
 | `seo.domains.backlinks.list` | Backlinks of a domain (域名外链列表) | List the links pointing to a domain: source page, target page, title, anchor text and the source's domain rating. | $0.015 per call | up to 20 |
-| `seo.domains.ranked_keywords.list` | Keywords a site ranks for (网站排名关键词) | List the keywords a domain ranks for on Google US: position, monthly volume, difficulty and landing page, up to 100 a call. | $0.065 per call | up to 100 |
+| `seo.domains.ranked_keywords.list` | Keywords a site ranks for (网站排名关键词) | List the keywords a domain ranks for on Google, in the US or another country: position, monthly volume, difficulty and landing page, up to 100 a page. | $0.065 per call | up to 100 |
 | `seo.keywords.related` | Keyword ideas and difficulty (关键词拓展与难度) | Enter a keyword and country and get related keywords and the questions people ask, each with a volume range and difficulty, up to 40 a call. | $0.0055 per call | up to 40 |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.

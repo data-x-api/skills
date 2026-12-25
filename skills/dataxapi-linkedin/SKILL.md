@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 13 LinkedIn endpoints, from $0.0008 a call, each at its own price (listed below). No LinkedIn account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public LinkedIn data (LinkedIn的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 13 LinkedIn endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public LinkedIn data (LinkedIn的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 13 LinkedIn endpoints with their prices and the questions each one answers. It was generated from catalog revision 2ab257e9aaf88344.
 
 What one call returns: `linkedin.companies.posts.list` with `username=unesco`, a recorded answer (10 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -85,7 +85,7 @@ curl -G "https://api.dataxapi.com/v1/linkedin/companies/posts/list" \
 | --- | --- | --- | --- | --- |
 | `linkedin.ads.get` | LinkedIn ad detail (LinkedIn 广告详情) | Get one ad of the LinkedIn Ad Library by its ID or link: advertiser, text, headline, images and videos, landing page, first and last day shown, bracket of impressions, the languages and locations targeted. | $0.002 per call | one object |
 | `linkedin.ads.search` | LinkedIn Ad Library search (LinkedIn 广告库搜索) | Search the ads of the LinkedIn Ad Library by keyword or by the company that advertises: advertiser, text, headline, images and videos, landing page, first and last day shown, bracket of impressions, the languages and locations targeted; can be limited to a country. | $0.002 per call | up to 24 |
-| `linkedin.companies.get` | LinkedIn company page (LinkedIn 公司主页) | Get a LinkedIn company page by handle or link: name, description, employee count, industry, size, kind of company, headquarters, website. | $0.002 per call | one object |
+| `linkedin.companies.get` | LinkedIn company page (LinkedIn 公司主页) | Get a LinkedIn company page by handle or link: name, description, followers, employee count, industry, size, kind of company, headquarters, website. | $0.002 per call | one object |
 | `linkedin.companies.posts.list` | LinkedIn company posts (LinkedIn 公司帖子) | Get the latest posts a LinkedIn company page shows publicly (up to 10), by handle or link: ID, link, text, time. No author and no counts, which the post capability gives; this page only, with no older page. | $0.002 per call | up to 10 |
 | `linkedin.posts.get` | LinkedIn post detail (LinkedIn 帖子详情) | Get one LinkedIn post by its activity ID or link: text, author, time, reaction count, comment count, images. | $0.002 per call | one object |
 | `linkedin.posts.search` | LinkedIn post search (LinkedIn 帖子搜索) | Find public LinkedIn posts by search terms: text, author, time, reaction count, comment count; can be limited to a recent period. Results come from a web search engine's index of LinkedIn, not LinkedIn's own search, and are not complete. | $0.002 per call | up to 10 |

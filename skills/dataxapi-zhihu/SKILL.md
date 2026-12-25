@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 19 Zhihu endpoints, from $0.0020 a call, each at its own price (listed below). No Zhihu account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Zhihu data (知乎的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 19 Zhihu endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public Zhihu data (知乎的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 19 Zhihu endpoints with their prices and the questions each one answers. It was generated from catalog revision 2ab257e9aaf88344.
 
 What one call returns: `zhihu.trends.list`, a recorded answer (30 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -96,7 +96,7 @@ curl -G "https://api.dataxapi.com/v1/zhihu/trends/list" \
 | `zhihu.comments.replies.list` | Zhihu comment replies (知乎评论回复) | Get a page of the replies under a top-level Zhihu comment: text, replier, likes, which comment each answers. Each reply also gives its IP location. | $0.002 per call | up to 20 |
 | `zhihu.pins.get` | Zhihu pin detail (知乎想法详情) | Get one Zhihu pin (short post) by ID or link: text, pictures, author, time posted, likes, comments, saves, reposts. | $0.002 per call | one object |
 | `zhihu.posts.search` | Zhihu content search (知乎内容搜索) | Get a page of Zhihu answers and articles matching a search; either kind alone, by relevance, newest or most upvoted. | $0.002 per call | up to 20 |
-| `zhihu.questions.answers.list` | Zhihu question answers (知乎问题回答) | Get the first 20 answers to a Zhihu question by ID or link, in Zhihu's own order: text, author, upvotes, comment and save counts. One page only. | $0.002 per call | up to 20 |
+| `zhihu.questions.answers.list` | Zhihu question answers (知乎问题回答) | Get the first 20 answers to a Zhihu question by ID or link, in Zhihu's own order: text, author, upvotes, comment and save counts. | $0.002 per call | up to 20 |
 | `zhihu.questions.get` | Zhihu question detail (知乎问题详情) | Get one Zhihu question by ID or link: title, details, when it was asked, answer, follower and view counts. | $0.002 per call | one object |
 | `zhihu.trends.list` | Zhihu hot list (知乎热榜) | Get Zhihu's hot list: the questions on it, their rank, heat (approximate), answer and follower counts, when each was asked, its summary and picture; an entry's ID is its question's. | $0.002 per call | up to 50 |
 | `zhihu.users.answers.list` | Zhihu user answers (知乎用户回答) | Get a page of the answers a Zhihu user has written, newest first. | $0.002 per call | up to 40 |

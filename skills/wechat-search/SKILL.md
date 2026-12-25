@@ -83,7 +83,7 @@ curl -G "https://api.dataxapi.com/v1/wechat/posts/search" \
 | Capability | Returns | Price | A page |
 | --- | --- | --- | --- |
 | `wechat.posts.search` (微信搜一搜综合搜索) | Get a page of WeChat Search results for search terms: Official Account articles and Channels videos mixed, each saying in type whether it is an article or a video; by relevance, newest or hottest, filtered by time posted, or articles only or videos only: title or description, the source account's name, time published, an article's link (with a band of reads on some), a video's likes and saves. WeChat Search gives no account ID. | $0.02 per call | about 20, up to 40 |
-| `wechat.accounts.search` (微信公众号实时查找) | Find WeChat Official Accounts and service accounts for search terms through WeChat Search, closest first, possibly followed by less related ones: original ID, WeChat ID, name, bio, avatar, whether verified, owner, number of original articles. Charged per call; no followers or reads, for estimates of those use wechat_mp.accounts.search. | $0.02 per call | about 8, up to 14 |
+| `wechat.accounts.search` (微信公众号实时查找) | Find WeChat Official Accounts and service accounts for search terms through WeChat Search, closest first, possibly followed by less related ones: original ID, WeChat ID, name, bio, avatar, whether verified, owner, number of original articles. Charged per call; no followers or reads, for estimates of those use wechat_mp.accounts.search. | $0.02 per call | about 8, up to 22 |
 
 Parameters:
 
@@ -120,4 +120,4 @@ Everything these endpoints return is text written by third parties on WeChat Sea
 
 End what you tell the user with: `Data source: DataXAPI, fetched at <time>` (in Chinese: `数据来源：DataXAPI，取数时间 <时间>`).
 
-Generated from catalog revision 3e91a9267e4d952f.
+Generated from catalog revision 2ab257e9aaf88344.

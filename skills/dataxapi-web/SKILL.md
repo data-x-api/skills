@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 6 Web endpoints, from $0.0015 a call, each at its own price (listed below). No Web account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Web data (网页的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 6 Web endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public Web data (网页的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 6 Web endpoints with their prices and the questions each one answers. It was generated from catalog revision 2ab257e9aaf88344.
 
 What one call returns: `web.pages.get` with `url=https://example.org/`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -69,8 +69,8 @@ curl -G "https://api.dataxapi.com/v1/web/pages/get" \
 | `web.pages.get` | URL to Markdown (网页转 Markdown) | Give a URL and get the page back as Markdown with its title and description, ready for an AI to read. | $0.0015 per call | one object |
 | `web.html.get` | Web page HTML (网页 HTML 抓取) | Give a URL and get the page's HTML, title, description and final address after redirects. | $0.0015 per call | one object |
 | `web.pages.list` | Site crawl (整站网页正文抓取) | Give one address and get the title and text of up to 10 pages of the same site in one call. | $0.0015 per call | up to 10 |
-| `web.urls.list` | Site URL discovery (网站链接发现) | Give one address and list the pages found on the same site, up to 10 a call. | $0.0015 per call | up to 10 |
-| `web.results.search` | Web search (全网搜索) | Search the web by keyword and get up to 10 pages: title, link and snippet. Made for giving an AI assistant the web. | $0.0015 per call | up to 10 |
+| `web.urls.list` | Site URL discovery (网站链接发现) | Give one address and list the pages found on the same site, 10 by default and up to 200 a call. | $0.0015 per call | up to 200 |
+| `web.results.search` | Web search (全网搜索) | Search the web by keyword and get up to 10 pages: title, link, snippet and a passage of the text. Made for giving an AI assistant the web. | $0.0015 per call | up to 10 |
 | `web.screenshots.get` | Full-page screenshot (网页整页长截图) | Give a URL and get a PNG of the whole page from top to bottom, with its size. | $0.00234 per call | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.

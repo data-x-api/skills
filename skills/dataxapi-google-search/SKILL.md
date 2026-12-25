@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 16 Google Search endpoints, from $0.00018 a call, each at its own price (listed below). No Google Search account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Google Search data (Google 搜索的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 16 Google Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public Google Search data (Google 搜索的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 16 Google Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 2ab257e9aaf88344.
 
 What one call returns: `google_search.sources.search` with `query=ceramic pour over`, a recorded answer (2 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -81,7 +81,7 @@ curl -G "https://api.dataxapi.com/v1/google_search/sources/search" \
 | `google_search.patents.search` | Google Patents search (Google 专利搜索) | Search Google Patents by keyword: publication number, title, assignee, inventor, filing and publication dates, and PDF link. | $0.0009 per call | up to 25 |
 | `google_search.local_results.search` | Google local results (Google 本地商户结果) | Get the local businesses Google shows for a keyword and city: 20 a call with address, rating, review count and coordinates. | $0.0003 per call | up to 20 |
 | `google_search.news.search` | Google News search (Google 新闻搜索) | Search Google News by keyword: headline, publisher, time published, link and snippet, 20 a call. | $0.0003 per call | up to 20 |
-| `google_search.keywords.history` | Google search interest over time (Google 搜索热度趋势) | See how searches for a term moved on Google over the last 12 months (0 to 100), by country. | $0.004 per call | one object |
+| `google_search.keywords.history` | Google search interest over time (Google 搜索热度趋势) | See how searches for a term moved on Google over the last 12 months (0 to 100), or from the last hour back to 2004, by country. | $0.004 per call | one object |
 | `google_search.jobs.search` | Google Jobs search (Google 职位搜索) | Search the openings Google gathers from job sites: title, company, location, description and every apply link. | $0.002 per call | up to 10 |
 | `google_search.ai_overviews.get` | Google AI Overviews (Google AI 概览（AI Overviews）) | See the AI Overview Google shows for a search: its full text and the pages it cites. Options include country, US state, city. | $0.00192 per call | one object |
 | `google_search.ai_mode.get` | Google AI Mode answers (Google AI 模式回答（AI Mode）) | Ask Google's AI Mode a question and get the full answer and the pages it cites. Options include country, US state, city, full screenshots. | $0.00372 per call; $0.0006 more for a full screenshot, only when delivered | one object |
