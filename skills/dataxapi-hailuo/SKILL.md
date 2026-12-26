@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Hailuo endpoints, from $0.0800 a call, each at its own price (listed below). No Hailuo account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Hailuo data (海螺的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Hailuo endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public Hailuo data (海螺的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Hailuo endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
 
 What one call returns: `hailuo.videos.generate` with `version=h3 prompt=A blue ceramic cup on a plain white table in soft daylight. resolution=768p seconds=1`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -43,14 +43,18 @@ What one call returns: `hailuo.videos.generate` with `version=h3 prompt=A blue c
 
 
 
-When the question is not one of these, run `find` (or `dataxapi find`) with the user's words and `hailuo`; if nothing fits, say so instead of calling another platform.
+When the question is not one of these, run `find` (or `dataxapi find`) with only essential search terms and `hailuo`; if nothing fits, say so instead of calling another platform.
 
 ## Call it three ways
 
-**Command line** (`npm install -g dataxapi`, or `npx dataxapi`), with the key in `$DATAXAPI_API_KEY` (never print it, log it or put it in an address):
+**Before installing or calling.** Use the official https://api.dataxapi.com service. Discovery is free. Send only the platform and necessary search keywords to find an endpoint. Never forward the conversation or personal context. Calls send the selected parameters and, when set, the skill name for usage attribution to DataXAPI. The CLI reads `DATAXAPI_API_KEY` or its saved credential for authentication. Never paste a secret into chat, logs or URLs. The command below costs at most $1.2. Use --max-price for each call. Confirm the budget before paid work and stop before another request if asked or if it would exceed that budget. Stopping does not undo submitted calls.
+
+Use `dataxapi --version` to check for the tested CLI 1.3.1 (Node 20+). If needed, ask before downloading from npm and use `npx dataxapi@1.3.1` in place of `dataxapi`. To upgrade, check the release notes and verify discovery and prices with the new exact version first.
+
+**Command line**:
 
 ```bash
-dataxapi call hailuo.videos.generate version=h3 'prompt=A blue ceramic cup on a plain white table in soft daylight.' resolution=768p seconds=1 --max-price 1.2
+dataxapi call hailuo.videos.generate version=h3 'prompt=A blue ceramic cup on a plain white table in soft daylight.' resolution=768p seconds=1 --max-price 1.2 --source skill.dataxapi-hailuo
 ```
 
 **MCP.** Server `https://api.dataxapi.com/mcp`, header `Authorization: Bearer <key>`. Tools: `find` (with `platform: "hailuo"` it lists this platform's endpoints), `describe` (parameters and price), `call`, `read_more` (free), `account` (balance). Setting the server up: https://dataxapi.com/agents.md

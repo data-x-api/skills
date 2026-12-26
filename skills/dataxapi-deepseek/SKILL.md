@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 DeepSeek endpoints, from $0.00768 a call, each at its own price (listed below). No DeepSeek account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public DeepSeek data (DeepSeek的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 DeepSeek endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
+DataXAPI returns public DeepSeek data (DeepSeek的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 DeepSeek endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
 
 What one call returns: `deepseek.answers.get` with `prompt=适合小户型的扫地机器人推荐哪款？`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -95,14 +95,18 @@ What one call returns: `deepseek.answers.get` with `prompt=适合小户型的扫
 
 
 
-When the question is not one of these, run `find` (or `dataxapi find`) with the user's words and `deepseek`; if nothing fits, say so instead of calling another platform.
+When the question is not one of these, run `find` (or `dataxapi find`) with only essential search terms and `deepseek`; if nothing fits, say so instead of calling another platform.
 
 ## Call it three ways
 
-**Command line** (`npm install -g dataxapi`, or `npx dataxapi`), with the key in `$DATAXAPI_API_KEY` (never print it, log it or put it in an address):
+**Before installing or calling.** Use the official https://api.dataxapi.com service. Discovery is free. Send only the platform and necessary search keywords to find an endpoint. Never forward the conversation or personal context. Calls send the selected parameters and, when set, the skill name for usage attribution to DataXAPI. The CLI reads `DATAXAPI_API_KEY` or its saved credential for authentication. Never paste a secret into chat, logs or URLs. The command below costs at most $0.00768. Use --max-price for each call. Confirm the budget before paid work and stop before another request if asked or if it would exceed that budget. Stopping does not undo submitted calls.
+
+Use `dataxapi --version` to check for the tested CLI 1.3.1 (Node 20+). If needed, ask before downloading from npm and use `npx dataxapi@1.3.1` in place of `dataxapi`. To upgrade, check the release notes and verify discovery and prices with the new exact version first.
+
+**Command line**:
 
 ```bash
-dataxapi call deepseek.answers.get 'prompt=适合小户型的扫地机器人推荐哪款？' --max-price 0.00768
+dataxapi call deepseek.answers.get 'prompt=适合小户型的扫地机器人推荐哪款？' --max-price 0.00768 --source skill.dataxapi-deepseek
 ```
 
 **MCP.** Server `https://api.dataxapi.com/mcp`, header `Authorization: Bearer <key>`. Tools: `find` (with `platform: "deepseek"` it lists this platform's endpoints), `describe` (parameters and price), `call`, `read_more` (free), `account` (balance). Setting the server up: https://dataxapi.com/agents.md
