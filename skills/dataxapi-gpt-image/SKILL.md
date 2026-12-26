@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 GPT Image endpoints, $0.21072 a call, each at its own price (listed below). No GPT Image account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public GPT Image data (GPT Image的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 GPT Image endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public GPT Image data (GPT Image的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 GPT Image endpoints with their prices and the questions each one answers. It was generated from catalog revision bcc5f20474afd972.
 
 What one call returns: `gpt_image.images.generate` with `version=2_6 prompt=A blue ceramic cup on a plain white table in soft daylight. size=1024x1024 quality=medium`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -46,20 +46,20 @@ When the question is not one of these, run `find` (or `dataxapi find`) with only
 
 ## Call it three ways
 
-**Before installing or calling.** Use the official https://api.dataxapi.com service. Discovery is free. Send only the platform and necessary search keywords to find an endpoint. Never forward the conversation or personal context. Calls send the selected parameters and, when set, the skill name for usage attribution to DataXAPI. The CLI reads `DATAXAPI_API_KEY` or its saved credential for authentication. Never paste a secret into chat, logs or URLs. The command below costs at most $0.21072. Use --max-price for each call. Confirm the budget before paid work and stop before another request if asked or if it would exceed that budget. Stopping does not undo submitted calls.
+**Before installing or calling.** Use the official https://api.dataxapi.com service. Discovery is free. Send only the platform and necessary search keywords to find an endpoint. Never forward the conversation or personal context. Calls send the selected parameters and, when set, the skill name for usage attribution to DataXAPI. The CLI reads `DATAXAPI_API_KEY` or its saved credential for authentication. Never paste a secret into chat, logs or URLs. The command below costs at most $0.04347. Use --max-price for each call. Confirm the budget before paid work and stop before another request if asked or if it would exceed that budget. Stopping does not undo submitted calls.
 
 Use `dataxapi --version` to check for the tested CLI 1.3.1 (Node 20+). If needed, ask before downloading from npm and use `npx dataxapi@1.3.1` in place of `dataxapi`. To upgrade, check the release notes and verify discovery and prices with the new exact version first.
 
 **Command line**:
 
 ```bash
-dataxapi call gpt_image.images.generate version=2_6 'prompt=A blue ceramic cup on a plain white table in soft daylight.' size=1024x1024 quality=medium --max-price 0.21072 --source skill.dataxapi-gpt-image
+dataxapi call gpt_image.images.generate version=2_6 'prompt=A blue ceramic cup on a plain white table in soft daylight.' size=1024x1024 quality=medium --max-price 0.04347 --source skill.dataxapi-gpt-image
 ```
 
 **MCP.** Server `https://api.dataxapi.com/mcp`, header `Authorization: Bearer <key>`. Tools: `find` (with `platform: "gpt_image"` it lists this platform's endpoints), `describe` (parameters and price), `call`, `read_more` (free), `account` (balance). Setting the server up: https://dataxapi.com/agents.md
 
 ```json
-{"capability":"gpt_image.images.generate","version":"2_6","prompt":"A blue ceramic cup on a plain white table in soft daylight.","size":"1024x1024","quality":"medium","max_price":"0.21072"}
+{"capability":"gpt_image.images.generate","version":"2_6","prompt":"A blue ceramic cup on a plain white table in soft daylight.","size":"1024x1024","quality":"medium","max_price":"0.04347"}
 ```
 
 **REST:**
@@ -71,13 +71,13 @@ curl "https://api.dataxapi.com/v1/gpt_image/images/generate" \
   -d '{"version":"2_6","prompt":"A blue ceramic cup on a plain white table in soft daylight.","size":"1024x1024","quality":"medium"}'
 ```
 
-`gpt_image.images.generate` costs By version/size/quality, max $0.21072 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268). Round up once per order (max $0.21072). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
+`gpt_image.images.generate` costs By version/size/quality, max $0.21072 per image. From $0.00474 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268). Round up once per order (max $0.21072). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
 
 ## Every GPT Image endpoint
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `gpt_image.images.generate` | GPT Image API (GPT Image 图片生成) | Generate images from a prompt with GPT Image 2.6, 2.5 or 2, with reference images and three quality levels, and fetch the original file by job ID. | By version/size/quality, max $0.21072 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268). Round up once per order (max $0.21072) | one object |
+| `gpt_image.images.generate` | GPT Image API (GPT Image 图片生成) | Generate images from a prompt with GPT Image 2.6, 2.5 or 2, with reference images and three quality levels, and fetch the original file by job ID. | By version/size/quality, max $0.21072 per image. From $0.00474 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268). Round up once per order (max $0.21072) | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
