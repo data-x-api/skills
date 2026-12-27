@@ -1,14 +1,14 @@
 ---
 name: dataxapi-brave
-description: "Public Brave data through DataXAPI: results. 1 endpoints, $0.0009 a call, a failed call is free. Use when the user asks about Brave content, accounts, comments or trends, or gives a Brave link, ID or account name. 通过 DataXAPI 取Brave的公开数据：results。1 个接口，一次 $0.0009，失败不收费。用户问到Brave的内容、账号、评论或热点，或给出Brave的链接、编号、账号名时使用。"
+description: "Public Brave data through DataXAPI: results. 1 endpoints, $0.0013 a call, a failed call is free. Use when the user asks about Brave content, accounts, comments or trends, or gives a Brave link, ID or account name. 通过 DataXAPI 取Brave的公开数据：results。1 个接口，一次 $0.0013，失败不收费。用户问到Brave的内容、账号、评论或热点，或给出Brave的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Brave数据 API · Brave data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Brave endpoints, $0.0009 a call, each at its own price (listed below). No Brave account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Brave endpoints, $0.0013 a call, each at its own price (listed below). No Brave account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Brave data (Brave的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Brave endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public Brave data (Brave的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Brave endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `brave.results.search` with `query=ceramic pour over`, a recorded answer (20 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -31,9 +31,9 @@ What one call returns: `brave.results.search` with `query=ceramic pour over`, a 
   },
   "meta": {
     "billing": {
-      "amount": "0.0009",
+      "amount": "0.0013",
       "currency": "USD",
-      "balance_after": "9.9991"
+      "balance_after": "9.9987"
     }
   }
 }
@@ -47,20 +47,20 @@ When the question is not one of these, run `find` (or `dataxapi find`) with only
 
 ## Call it three ways
 
-**Before installing or calling.** Use the official https://api.dataxapi.com service. Discovery is free. Send only the platform and necessary search keywords to find an endpoint. Never forward the conversation or personal context. Calls send the selected parameters and, when set, the skill name for usage attribution to DataXAPI. The CLI reads `DATAXAPI_API_KEY` or its saved credential for authentication. Never paste a secret into chat, logs or URLs. The command below costs at most $0.0009. Use --max-price for each call. Confirm the budget before paid work and stop before another request if asked or if it would exceed that budget. Stopping does not undo submitted calls.
+**Before installing or calling.** Use the official https://api.dataxapi.com service. Discovery is free. Send only the platform and necessary search keywords to find an endpoint. Never forward the conversation or personal context. Calls send the selected parameters and, when set, the skill name for usage attribution to DataXAPI. The CLI reads `DATAXAPI_API_KEY` or its saved credential for authentication. Never paste a secret into chat, logs or URLs. The command below costs at most $0.0013. Use --max-price for each call. Confirm the budget before paid work and stop before another request if asked or if it would exceed that budget. Stopping does not undo submitted calls.
 
 Use `dataxapi --version` to check for the tested CLI 1.3.1 (Node 20+). If needed, ask before downloading from npm and use `npx dataxapi@1.3.1` in place of `dataxapi`. To upgrade, check the release notes and verify discovery and prices with the new exact version first.
 
 **Command line**:
 
 ```bash
-dataxapi call brave.results.search 'query=ceramic pour over' --max-price 0.0009 --source skill.dataxapi-brave
+dataxapi call brave.results.search 'query=ceramic pour over' --max-price 0.0013 --source skill.dataxapi-brave
 ```
 
 **MCP.** Server `https://api.dataxapi.com/mcp`, header `Authorization: Bearer <key>`. Tools: `find` (with `platform: "brave"` it lists this platform's endpoints), `describe` (parameters and price), `call`, `read_more` (free), `account` (balance). Setting the server up: https://dataxapi.com/agents.md
 
 ```json
-{"capability":"brave.results.search","query":"ceramic pour over","max_price":"0.0009"}
+{"capability":"brave.results.search","query":"ceramic pour over","max_price":"0.0013"}
 ```
 
 **REST:**
@@ -71,13 +71,13 @@ curl -G "https://api.dataxapi.com/v1/brave/results/search" \
   -H "Authorization: Bearer $DATAXAPI_API_KEY"
 ```
 
-`brave.results.search` costs $0.0009 per call. Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
+`brave.results.search` costs $0.0013 per call. Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
 
 ## Every Brave endpoint
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `brave.results.search` | Brave search results (Brave 搜索结果) | Get Brave Search's web results for a query: position, title, link and snippet, by country, 20 a call. | $0.0009 per call | up to 20 |
+| `brave.results.search` | Brave search results (Brave 搜索结果) | Get Brave Search's web results for a query: position, title, link and snippet, by country, 20 a call. | $0.0013 per call | up to 20 |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 

@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Seedream endpoints, $0.0900 a call, each at its own price (listed below). No Seedream account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Seedream data (即梦图片的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Seedream endpoints with their prices and the questions each one answers. It was generated from catalog revision bcc5f20474afd972.
+DataXAPI returns public Seedream data (即梦图片的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Seedream endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `seedream.images.generate` with `version=5_5 prompt=A blue ceramic cup on a plain white table in soft daylight. size=2k`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -71,13 +71,13 @@ curl "https://api.dataxapi.com/v1/seedream/images/generate" \
   -d '{"version":"5_5","prompt":"A blue ceramic cup on a plain white table in soft daylight.","size":"2k"}'
 ```
 
-`seedream.images.generate` costs By version/size, max $0.09 per image. From $0.035 per image. Defaults for one image (5_5/2k $0.035, 5_0_pro/2k $0.09). Round up once per order (max $0.09). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
+`seedream.images.generate` costs By version/size, max $0.09 per image. From $0.018 per image. Defaults for one image (5_5/2k $0.035, 5_0_pro/2k $0.09, 5_0_flash/1024x1536 $0.018). Round up once per order (max $0.09). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
 
 ## Every Seedream endpoint
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `seedream.images.generate` | Seedream API (即梦 Seedream 图片生成) | Generate 1K or 2K images from a prompt with ByteDance's Seedream 5.5 or 5.0 Pro, and fetch the original file by job ID. | By version/size, max $0.09 per image. From $0.035 per image. Defaults for one image (5_5/2k $0.035, 5_0_pro/2k $0.09). Round up once per order (max $0.09) | one object |
+| `seedream.images.generate` | Seedream API (即梦 Seedream 图片生成) | Generate 1K or 2K images from a prompt with ByteDance's Seedream 5.5 (including portrait), 5.0 Flash or 5.0 Pro, and fetch the original file by job ID. | By version/size, max $0.09 per image. From $0.018 per image. Defaults for one image (5_5/2k $0.035, 5_0_pro/2k $0.09, 5_0_flash/1024x1536 $0.018). Round up once per order (max $0.09) | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 

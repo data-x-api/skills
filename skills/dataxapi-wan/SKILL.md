@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Wan endpoints, from $0.28 a call, each at its own price (listed below). No Wan account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Wan data (万相的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Wan endpoints with their prices and the questions each one answers. It was generated from catalog revision bcc5f20474afd972.
+DataXAPI returns public Wan data (万相的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Wan endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `wan.videos.generate` with `version=3_0 prompt=A blue ceramic cup on a plain white table in soft daylight. resolution=480p seconds=5`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -72,13 +72,13 @@ curl "https://api.dataxapi.com/v1/wan/videos/generate" \
   -d '{"version":"3_0","prompt":"A blue ceramic cup on a plain white table in soft daylight.","resolution":"480p","seconds":"5"}'
 ```
 
-`wan.videos.generate` costs By version/resolution, max $0.28 per ordered second. Defaults for 5 seconds (3_0/720p $0.5, 3_0_prime/720p $0.7, happywan/720p $0.5). Round up once per order (max $9). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
+`wan.videos.generate` costs By version/resolution, max $0.28 per ordered second. Defaults for 5 seconds (3_0/720p $0.5, 3_0_prime/720p $0.7, happywan/720p $0.5, happywan_prime/720p $0.7). Round up once per order (max $12.6). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
 
 ## Every Wan endpoint
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `wan.videos.generate` | Wan video API (通义万相视频生成) | Generate video from a prompt or from first and last frames with Alibaba's Wan 3.0, from 480p to 1080p by version, billed by the second. | By version/resolution, max $0.28 per ordered second. Defaults for 5 seconds (3_0/720p $0.5, 3_0_prime/720p $0.7, happywan/720p $0.5). Round up once per order (max $9) | one object |
+| `wan.videos.generate` | Wan video API (通义万相视频生成) | Generate video from a prompt or from first and last frames with Alibaba's Wan 3.0, 3.0 Prime, HappyWan or HappyWan Prime, from 480p to 1080p by version, billed by the second. | By version/resolution, max $0.28 per ordered second. Defaults for 5 seconds (3_0/720p $0.5, 3_0_prime/720p $0.7, happywan/720p $0.5, happywan_prime/720p $0.7). Round up once per order (max $12.6) | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 

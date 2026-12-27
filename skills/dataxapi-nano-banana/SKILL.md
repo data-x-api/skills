@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Nano Banana endpoints, $0.3402 a call, each at its own price (listed below). No Nano Banana account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Nano Banana data (Nano Banana的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Nano Banana endpoints with their prices and the questions each one answers. It was generated from catalog revision bcc5f20474afd972.
+DataXAPI returns public Nano Banana data (Nano Banana的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Nano Banana endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `nano_banana.images.generate` with `version=3 prompt=A blue ceramic cup on a plain white table in soft daylight. size=1k`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -71,13 +71,13 @@ curl "https://api.dataxapi.com/v1/nano_banana/images/generate" \
   -d '{"version":"3","prompt":"A blue ceramic cup on a plain white table in soft daylight.","size":"1k"}'
 ```
 
-`nano_banana.images.generate` costs By version/size, max $0.3402 per image. From $0.0336 per image. Defaults for one image (3/1k $0.0336). Round up once per order (max $0.3402). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
+`nano_banana.images.generate` costs By version/size, max $0.3402 per image. From $0.0336 per image. Defaults for one image (3/1k $0.0336, pro/1k $0.1344, 2_1/1k $0.0336). Round up once per order (max $0.3402). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
 
 ## Every Nano Banana endpoint
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `nano_banana.images.generate` | Nano Banana API (Nano Banana 图片生成) | Generate or edit images from a prompt with Nano Banana 3, from 1K to 8K, with reference images, and fetch the original file by job ID. | By version/size, max $0.3402 per image. From $0.0336 per image. Defaults for one image (3/1k $0.0336). Round up once per order (max $0.3402) | one object |
+| `nano_banana.images.generate` | Nano Banana API (Nano Banana 图片生成) | Generate or edit images from a prompt with Nano Banana 3, 2.1, Pro, from 1K to 8K, with reference images, and fetch the original file by job ID. | By version/size, max $0.3402 per image. From $0.0336 per image. Defaults for one image (3/1k $0.0336, pro/1k $0.1344, 2_1/1k $0.0336). Round up once per order (max $0.3402) | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 

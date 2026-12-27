@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Trustpilot endpoints, $0.0020 a call, each at its own price (listed below). No Trustpilot account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Trustpilot data (Trustpilot的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Trustpilot endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public Trustpilot data (Trustpilot的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Trustpilot endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `trustpilot.companies.reviews.list` with `domain=example.org`, a recorded answer (20 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -79,7 +79,7 @@ curl -G "https://api.dataxapi.com/v1/trustpilot/companies/reviews/list" \
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `trustpilot.companies.reviews.list` | Trustpilot reviews (Trustpilot 企业评价) | Enter a company's website domain and get its 20 latest Trustpilot reviews: title, text, stars and date. | $0.002 per call | up to 20 |
+| `trustpilot.companies.reviews.list` | Trustpilot reviews (Trustpilot 企业评价) | Enter a company's website domain and get its 20 latest Trustpilot reviews: title, text, stars and date. Star ratings and language can be chosen. | $0.002 per call | up to 20 |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 

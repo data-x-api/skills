@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 GPT Image endpoints, $0.21072 a call, each at its own price (listed below). No GPT Image account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public GPT Image data (GPT Image的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 GPT Image endpoints with their prices and the questions each one answers. It was generated from catalog revision bcc5f20474afd972.
+DataXAPI returns public GPT Image data (GPT Image的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 GPT Image endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `gpt_image.images.generate` with `version=2_6 prompt=A blue ceramic cup on a plain white table in soft daylight. size=1024x1024 quality=medium`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -71,13 +71,13 @@ curl "https://api.dataxapi.com/v1/gpt_image/images/generate" \
   -d '{"version":"2_6","prompt":"A blue ceramic cup on a plain white table in soft daylight.","size":"1024x1024","quality":"medium"}'
 ```
 
-`gpt_image.images.generate` costs By version/size/quality, max $0.21072 per image. From $0.00474 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268). Round up once per order (max $0.21072). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
+`gpt_image.images.generate` costs By version/size/quality, max $0.21072 per image. From $0.00474 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268, 2_6_sunburst/1024x1024/medium $0.04347, 2_6_flare/1024x1024/medium $0.04347, 2_5_sunburst/1024x1024/medium $0.01317, 2_5_flare/1024x1024/medium $0.01317). Round up once per order (max $0.21072). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
 
 ## Every GPT Image endpoint
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `gpt_image.images.generate` | GPT Image API (GPT Image 图片生成) | Generate images from a prompt with GPT Image 2.6, 2.5 or 2, with reference images and three quality levels, and fetch the original file by job ID. | By version/size/quality, max $0.21072 per image. From $0.00474 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268). Round up once per order (max $0.21072) | one object |
+| `gpt_image.images.generate` | GPT Image API (GPT Image 图片生成) | Generate images from a prompt with GPT Image 2.6, 2.5 (including Sunburst and Flare) or 2, with reference images and three quality levels, and fetch the original file by job ID. | By version/size/quality, max $0.21072 per image. From $0.00474 per image. Defaults for one image (2_6/1024x1024/medium $0.04347, 2_5/1024x1024/medium $0.01317, 2/1024x1024/medium $0.05268, 2_6_sunburst/1024x1024/medium $0.04347, 2_6_flare/1024x1024/medium $0.04347, 2_5_sunburst/1024x1024/medium $0.01317, 2_5_flare/1024x1024/medium $0.01317). Round up once per order (max $0.21072) | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 

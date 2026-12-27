@@ -6,6 +6,7 @@ comment-analysis	dataxapi-comment-analysis	评论分析 · Comment analysis · D
 competitor-monitoring	dataxapi-competitor-monitoring	竞品账号监测 · Competitor monitoring · DataXAPI
 creator-video-transcripts	dataxapi-creator-video-transcripts	博主视频转文字 · A creator's videos to text · DataXAPI
 dataxapi-afu	dataxapi-afu	蚂蚁阿福数据 API · Ant Afu data API · DataXAPI
+dataxapi-ahrefs	dataxapi-ahrefs	Ahrefs数据 API · Ahrefs data API · DataXAPI
 dataxapi-ai-search	dataxapi-ai-search	AI 提问量数据 API · AI prompt volume data API · DataXAPI
 dataxapi-airbnb	dataxapi-airbnb	Airbnb数据 API · Airbnb data API · DataXAPI
 dataxapi-alibaba-1688	dataxapi-alibaba-1688	1688数据 API · 1688 data API · DataXAPI
@@ -32,6 +33,7 @@ dataxapi-ebay	dataxapi-ebay	eBay数据 API · eBay data API · DataXAPI
 dataxapi-ernie	dataxapi-ernie	文心数据 API · ERNIE data API · DataXAPI
 dataxapi-etsy	dataxapi-etsy	Etsy数据 API · Etsy data API · DataXAPI
 dataxapi-facebook	dataxapi-facebook	Facebook数据 API · Facebook data API · DataXAPI
+dataxapi-g2	dataxapi-g2	G2数据 API · G2 data API · DataXAPI
 dataxapi-gemini	dataxapi-gemini	Gemini数据 API · Gemini data API · DataXAPI
 dataxapi-glassdoor	dataxapi-glassdoor	Glassdoor数据 API · Glassdoor data API · DataXAPI
 dataxapi-google-maps	dataxapi-google-maps	Google 地图数据 API · Google Maps data API · DataXAPI
@@ -49,6 +51,7 @@ dataxapi-kimi	dataxapi-kimi	Kimi数据 API · Kimi data API · DataXAPI
 dataxapi-kling	dataxapi-kling	可灵数据 API · Kling data API · DataXAPI
 dataxapi-kuaishou	dataxapi-kuaishou	快手数据 API · Kuaishou data API · DataXAPI
 dataxapi-linkedin	dataxapi-linkedin	LinkedIn数据 API · LinkedIn data API · DataXAPI
+dataxapi-magi	dataxapi-magi	MAGI数据 API · MAGI data API · DataXAPI
 dataxapi-meta-ai	dataxapi-meta-ai	Meta AI数据 API · Meta AI data API · DataXAPI
 dataxapi-meta	dataxapi-meta	Meta 广告库数据 API · Meta Ad Library data API · DataXAPI
 dataxapi-metaso	dataxapi-metaso	秘塔数据 API · Metaso data API · DataXAPI
@@ -62,6 +65,7 @@ dataxapi-qwen	dataxapi-qwen	千问数据 API · Qwen data API · DataXAPI
 dataxapi-reddit	dataxapi-reddit	Reddit数据 API · Reddit data API · DataXAPI
 dataxapi-seedance	dataxapi-seedance	即梦视频数据 API · Seedance data API · DataXAPI
 dataxapi-seedream	dataxapi-seedream	即梦图片数据 API · Seedream data API · DataXAPI
+dataxapi-semrush	dataxapi-semrush	Semrush数据 API · Semrush data API · DataXAPI
 dataxapi-seo	dataxapi-seo	SEO 数据数据 API · SEO data data API · DataXAPI
 dataxapi-shopee	dataxapi-shopee	Shopee数据 API · Shopee data API · DataXAPI
 dataxapi-shopify	dataxapi-shopify	Shopify数据 API · Shopify data API · DataXAPI

@@ -1,14 +1,14 @@
 ---
 name: dataxapi-google-search
-description: "Public Google Search data through DataXAPI: images, keywords, sources, results, scholar, full. 16 endpoints, from $0.00018 a call, a failed call is free. Use when the user asks about Google Search content, accounts, comments or trends, or gives a Google Search link, ID or account name. 通过 DataXAPI 取Google 搜索的公开数据：图片、关键词、sources、results、scholar、full。16 个接口，一次 $0.00018 起，失败不收费。用户问到Google 搜索的内容、账号、评论或热点，或给出Google 搜索的链接、编号、账号名时使用。"
+description: "Public Google Search data through DataXAPI: videos, images, keywords, flights, hotels, full. 25 endpoints, from $0.00018 a call, a failed call is free. Use when the user asks about Google Search content, accounts, comments or trends, or gives a Google Search link, ID or account name. 通过 DataXAPI 取Google 搜索的公开数据：视频、图片、关键词、flights、hotels、full。25 个接口，一次 $0.00018 起，失败不收费。用户问到Google 搜索的内容、账号、评论或热点，或给出Google 搜索的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Google 搜索数据 API · Google Search data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 16 Google Search endpoints, from $0.00018 a call, each at its own price (listed below). No Google Search account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 25 Google Search endpoints, from $0.00018 a call, each at its own price (listed below). No Google Search account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Google Search data (Google 搜索的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 16 Google Search endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public Google Search data (Google 搜索的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 25 Google Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `google_search.sources.search` with `query=ceramic pour over`, a recorded answer (2 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -84,8 +84,14 @@ curl -G "https://api.dataxapi.com/v1/google_search/sources/search" \
 | `google_search.scholar.search` | Google Scholar search (Google 学术搜索) | Search Google Scholar by keyword: paper title, year, publication, citation count, snippet and PDF link. | $0.002 per call | up to 10 |
 | `google_search.patents.search` | Google Patents search (Google 专利搜索) | Search Google Patents by keyword: publication number, title, assignee, inventor, filing and publication dates, and PDF link. | $0.0009 per call | up to 25 |
 | `google_search.local_results.search` | Google local results (Google 本地商户结果) | Get the local businesses Google shows for a keyword and city: 20 a call with address, rating, review count and coordinates. | $0.0003 per call | up to 20 |
-| `google_search.news.search` | Google News search (Google 新闻搜索) | Search Google News by keyword: headline, publisher, time published, link and snippet, 20 a call. | $0.0003 per call | up to 20 |
+| `google_search.news.search` | Google News search (Google 新闻搜索) | Search Google News by keyword: headline, publisher, time published and link, with a snippet where there is one, up to 20 a call. | $0.0007 per call | up to 20 |
 | `google_search.keywords.history` | Google search interest over time (Google 搜索热度趋势) | See how searches for a term moved on Google over the last 12 months (0 to 100), or from the last hour back to 2004, by country. | $0.004 per call | one object |
+| `google_search.keywords.comparison.list` | Google Trends comparison (Google 搜索热度对比) | Compare 2 to 5 keywords on one Google Trends scale: a series for each, where 100 is the busiest moment of any of them, from the last hour back to 2004, by country. | $0.004 per call | up to 5 |
+| `google_search.keywords.regions.list` | Google search interest by region (Google 搜索热度的地区分布) | See where 1 to 5 keywords are searched most: by country, or by state or province within one country. One keyword gives relative interest, 100 in the top place; several give each one's percentage in every place. | $0.004 per call | up to 250 |
+| `google_search.flights.search` | Google Flights search (Google 航班搜索) | Search Google Flights for one day between two airports, one way or round trip: each flight's price, airline, flight numbers, times, stops and total duration. | $0.003 per call | up to 100 |
+| `google_search.flights.calendar.list` | Google Flights price calendar (Google 航班价格日历) | Get the lowest fare for each day of a span on one route, one way or a round trip of set length, up to 120 days a call, to see which day is cheapest. | $0.003 per call | up to 120 |
+| `google_search.hotels.search` | Google Hotels search (Google 酒店搜索) | Search Google Hotels by place and dates: each hotel's nightly and total price, rating, reviews, stars, amenities, position and photos, about 20 a call. | $0.003 per call | up to 40 |
+| `google_search.hotels.get` | Google hotel details and offers (Google 酒店详情与报价) | Look up one hotel by ID: the nightly and total price and booking link on each site that sells it, with its address, phone, website, check-in and check-out times and amenities. | $0.003 per call | one object |
 | `google_search.jobs.search` | Google Jobs search (Google 职位搜索) | Search the openings Google gathers from job sites: title, company, location, description and every apply link. | $0.002 per call | up to 10 |
 | `google_search.ai_overviews.get` | Google AI Overviews (Google AI 概览（AI Overviews）) | See the AI Overview Google shows for a search: its full text and the pages it cites. Options include country, US state, city. | $0.00192 per call | one object |
 | `google_search.ai_mode.get` | Google AI Mode answers (Google AI 模式回答（AI Mode）) | Ask Google's AI Mode a question and get the full answer and the pages it cites. Options include country, US state, city, full screenshots. | $0.00372 per call; $0.0006 more for a full screenshot, only when delivered | one object |
@@ -93,6 +99,9 @@ curl -G "https://api.dataxapi.com/v1/google_search/sources/search" \
 | `google_search.full.results.search` | Google SERP (Google 搜索结果整页（SERP）) | Get a whole Google US results page in one call: ranked organic results plus People Also Ask, related searches, videos and products. | $0.00138 per call | one object |
 | `google_search.links.list` | Google redirect link resolver (Google 跳转链接还原) | Turn up to 20 Google redirect links into the addresses they point to, in one call. | $0.00018 per call | up to 20 |
 | `google_search.keywords.volume.get` | Google keyword search volume (Google 关键词月搜索量) | Get the US monthly search volume of up to 1,000 keywords in one call, with month-by-month figures. | $0.162 per call | up to 1000 |
+| `google_search.products.search` | Google Shopping search (Google 购物搜索) | Search Google Shopping by keyword: product title, current and original price, seller, rating, review count, image and link across stores, in 18 countries, up to 10 a call. Made for comparing prices. | $0.001 per call | up to 10 |
+| `google_search.videos.search` | Google Videos search (Google 视频搜索) | Search Google Videos by keyword: title, link, position and description of videos on YouTube, Facebook, news sites and elsewhere, from the last day, week or year if you wish, 10 a call. | $0.0015 per call | up to 10 |
+| `google_search.lens.search` | Google Lens image search (Google 以图搜图) | Give the URL of a picture and Google Lens finds the same and similar pictures online and the pages they are on, up to 60 a call. For tracing a picture's source, copies and look-alike products. | $0.0015 per call | up to 60 |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
@@ -105,6 +114,12 @@ Each endpoint's whole contract (parameters, fields, a recorded response) is its 
 - `google_search.local_results.search`: https://dataxapi.com/apis/google_search/local_results/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/local_results/search.md
 - `google_search.news.search`: https://dataxapi.com/apis/google_search/news/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/news/search.md
 - `google_search.keywords.history`: https://dataxapi.com/apis/google_search/keywords/history/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/keywords/history.md
+- `google_search.keywords.comparison.list`: https://dataxapi.com/apis/google_search/keywords/comparison/list/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/keywords/comparison/list.md
+- `google_search.keywords.regions.list`: https://dataxapi.com/apis/google_search/keywords/regions/list/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/keywords/regions/list.md
+- `google_search.flights.search`: https://dataxapi.com/apis/google_search/flights/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/flights/search.md
+- `google_search.flights.calendar.list`: https://dataxapi.com/apis/google_search/flights/calendar/list/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/flights/calendar/list.md
+- `google_search.hotels.search`: https://dataxapi.com/apis/google_search/hotels/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/hotels/search.md
+- `google_search.hotels.get`: https://dataxapi.com/apis/google_search/hotels/get/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/hotels/get.md
 - `google_search.jobs.search`: https://dataxapi.com/apis/google_search/jobs/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/jobs/search.md
 - `google_search.ai_overviews.get`: https://dataxapi.com/apis/google_search/ai_overviews/get/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/ai_overviews/get.md
 - `google_search.ai_mode.get`: https://dataxapi.com/apis/google_search/ai_mode/get/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/ai_mode/get.md
@@ -112,6 +127,9 @@ Each endpoint's whole contract (parameters, fields, a recorded response) is its 
 - `google_search.full.results.search`: https://dataxapi.com/apis/google_search/full/results/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/full/results/search.md
 - `google_search.links.list`: https://dataxapi.com/apis/google_search/links/list/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/links/list.md
 - `google_search.keywords.volume.get`: https://dataxapi.com/apis/google_search/keywords/volume/get/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/keywords/volume/get.md
+- `google_search.products.search`: https://dataxapi.com/apis/google_search/products/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/products/search.md
+- `google_search.videos.search`: https://dataxapi.com/apis/google_search/videos/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/videos/search.md
+- `google_search.lens.search`: https://dataxapi.com/apis/google_search/lens/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/lens/search.md
 
 ## Paging and money
 

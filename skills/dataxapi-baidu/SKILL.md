@@ -1,16 +1,16 @@
 ---
 name: dataxapi-baidu
-description: "Public Baidu data through DataXAPI: answers, results. 2 endpoints, from $0.0050 a call, a failed call is free. Use when the user asks about Baidu content, accounts, comments or trends, or gives a Baidu link, ID or account name. 通过 DataXAPI 取百度的公开数据：回答、results。2 个接口，一次 $0.0050 起，失败不收费。用户问到百度的内容、账号、评论或热点，或给出百度的链接、编号、账号名时使用。"
+description: "Public Baidu data through DataXAPI: answers, keywords, results. 3 endpoints, from $0.0050 a call, a failed call is free. Use when the user asks about Baidu content, accounts, comments or trends, or gives a Baidu link, ID or account name. 通过 DataXAPI 取百度的公开数据：回答、关键词、results。3 个接口，一次 $0.0050 起，失败不收费。用户问到百度的内容、账号、评论或热点，或给出百度的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 百度数据 API · Baidu data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 2 Baidu endpoints, from $0.0050 a call, each at its own price (listed below). No Baidu account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 Baidu endpoints, from $0.0050 a call, each at its own price (listed below). No Baidu account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Baidu data (百度的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 2 Baidu endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public Baidu data (百度的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 Baidu endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
-What one call returns: `baidu.results.search` with `query=ceramic pour over`, a recorded answer (12 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
+What one call returns: `baidu.results.search` with `query=ceramic pour over`, a recorded answer (8 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
 ```json
 {
@@ -19,14 +19,13 @@ What one call returns: `baidu.results.search` with `query=ceramic pour over`, a 
       {
         "url": "https://www.dataxapi.com/examples/1819531838984850",
         "title": "ceramic pour over入门指南：一篇讲清楚",
-        "kind": "paid",
         "position": 1,
         "snippet": "把ceramic pour over从头到尾讲清楚，看完少走弯路"
       }
     ]
   },
   "page": {
-    "returned": 12,
+    "returned": 8,
     "has_more": false,
     "next_cursor": null
   },
@@ -67,10 +66,9 @@ dataxapi call baidu.results.search 'query=ceramic pour over' --max-price 0.005 -
 **REST:**
 
 ```bash
-curl "https://api.dataxapi.com/v1/baidu/results/search" \
-  -H "Authorization: Bearer $DATAXAPI_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{"query":"ceramic pour over"}'
+curl -G "https://api.dataxapi.com/v1/baidu/results/search" \
+  --data-urlencode "query=ceramic pour over" \
+  -H "Authorization: Bearer $DATAXAPI_API_KEY"
 ```
 
 `baidu.results.search` costs $0.005 per call. Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
@@ -79,12 +77,14 @@ curl "https://api.dataxapi.com/v1/baidu/results/search" \
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `baidu.results.search` | Baidu search results (百度搜索结果) | Get Baidu's web results for a query: position, title, link and snippet, each marked as an ad or organic. | $0.005 per call | up to 30 |
+| `baidu.results.search` | Baidu search results (百度搜索结果) | Get the first page of Baidu's web results for a query: position, title, link and snippet, usually in 4 to 8 seconds. | $0.005 per call | up to 10 |
+| `baidu.keywords.index.get` | Baidu Index of a keyword for one day (百度指数（一个词一天）) | Get a keyword's Baidu search index for one day: all of China, a province or a city, on computers, phones or both. One keyword, one day and one figure a call, not a curve; for a trend, ask for more days. | $0.065 per call | one object |
 | `baidu.answers.get` | Baidu AI Search answers (百度 AI 搜索回答) | Ask Baidu AI Search a question and get the full answer and the pages it cites: what Baidu users read first. | $0.0075 per call | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
 - `baidu.results.search`: https://dataxapi.com/apis/baidu/results/search/?ref=skills-dataxapi-baidu · https://dataxapi.com/apis/baidu/results/search.md
+- `baidu.keywords.index.get`: https://dataxapi.com/apis/baidu/keywords/index/get/?ref=skills-dataxapi-baidu · https://dataxapi.com/apis/baidu/keywords/index/get.md
 - `baidu.answers.get`: https://dataxapi.com/apis/baidu/answers/get/?ref=skills-dataxapi-baidu · https://dataxapi.com/apis/baidu/answers/get.md
 
 ## Paging and money

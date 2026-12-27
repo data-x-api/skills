@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Kling endpoints, from $0.246 a call, each at its own price (listed below). No Kling account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Kling data (可灵的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Kling endpoints with their prices and the questions each one answers. It was generated from catalog revision bcc5f20474afd972.
+DataXAPI returns public Kling data (可灵的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Kling endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
 
 What one call returns: `kling.videos.generate` with `version=4_0 prompt=A blue ceramic cup on a plain white table in soft daylight. resolution=720p seconds=3`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -72,13 +72,13 @@ curl "https://api.dataxapi.com/v1/kling/videos/generate" \
   -d '{"version":"4_0","prompt":"A blue ceramic cup on a plain white table in soft daylight.","resolution":"720p","seconds":"3"}'
 ```
 
-`kling.videos.generate` costs By version/resolution, max $0.246 per ordered second. Defaults for 5 seconds (4_5/1080p $1.23, 4_0/720p $0.785, 4_0_flash/720p $0.47). Round up once per order (max $2.46). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
+`kling.videos.generate` costs By version/resolution, max $0.246 per ordered second. Defaults for 5 seconds (4_5/1080p $1.23, 4_0/720p $0.785, 4_0_flash/720p $0.47, 3_0/720p $0.42). Round up once per order (max $3.525). Every capability ID maps to its path: dots become slashes under `/v1`. Finding endpoints, reading their parameters and their prices is free and needs no key.
 
 ## Every Kling endpoint
 
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
-| `kling.videos.generate` | Kling API (可灵视频生成) | Generate video from a prompt or from first and last frames with Kling 4.5, 4.0 or 4.0 Flash, at 720p or 1080p by version, billed by the second. | By version/resolution, max $0.246 per ordered second. Defaults for 5 seconds (4_5/1080p $1.23, 4_0/720p $0.785, 4_0_flash/720p $0.47). Round up once per order (max $2.46) | one object |
+| `kling.videos.generate` | Kling API (可灵视频生成) | Generate video from a prompt or from first and last frames with Kling 4.5, 4.0, 4.0 Flash or 3.0, at 720p or 1080p by version, billed by the second. Version 3.0 is silent. | By version/resolution, max $0.246 per ordered second. Defaults for 5 seconds (4_5/1080p $1.23, 4_0/720p $0.785, 4_0_flash/720p $0.47, 3_0/720p $0.42). Round up once per order (max $3.525) | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
