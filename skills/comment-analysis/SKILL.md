@@ -74,7 +74,7 @@ Seeing the plan is free and needs no key; running is charged per call and needs 
 dataxapi run comments platform=douyin id=7694940173372575014 pages=3 --plan
 ```
 
-With these inputs the plan is 3 calls, at most $0.006, about $0.006 when every call returns a typical page (price book 192, catalog revision 567d45f03acc203c). Other inputs and other platforms come to other amounts: the plan says. No run of this task is opened above 10 calls or $0.05.
+With these inputs the plan is 3 calls, at most $0.006, about $0.006 when every call returns a typical page (price book 196, catalog revision 25282316053e765a). Other inputs and other platforms come to other amounts: the plan says. No run of this task is opened above 10 calls or $0.05.
 
 2. **Tell the user** what the plan says it can cost at most, then run it, capped at that amount, with the table written to a file:
 

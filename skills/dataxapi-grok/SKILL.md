@@ -1,14 +1,14 @@
 ---
 name: dataxapi-grok
-description: "Public Grok data through DataXAPI: answers. 1 endpoints, $0.00522 a call, a failed call is free. Use when the user asks about Grok content, accounts, comments or trends, or gives a Grok link, ID or account name. 通过 DataXAPI 取Grok的公开数据：回答。1 个接口，一次 $0.00522，失败不收费。用户问到Grok的内容、账号、评论或热点，或给出Grok的链接、编号、账号名时使用。"
+description: "Public Grok data through DataXAPI: videos, answers. 2 endpoints, from $0.00522 a call, a failed call is free. Use when the user asks about Grok content, accounts, comments or trends, or gives a Grok link, ID or account name. 通过 DataXAPI 取Grok的公开数据：视频、回答。2 个接口，一次 $0.00522 起，失败不收费。用户问到Grok的内容、账号、评论或热点，或给出Grok的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Grok数据 API · Grok data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Grok endpoints, $0.00522 a call, each at its own price (listed below). No Grok account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 2 Grok endpoints, from $0.00522 a call, each at its own price (listed below). No Grok account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Grok data (Grok的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Grok endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public Grok data (Grok的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 2 Grok endpoints with their prices and the questions each one answers. It was generated from catalog revision 25282316053e765a.
 
 What one call returns: `grok.answers.get` with `prompt=What is the best CRM software for small businesses?`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -96,10 +96,12 @@ curl "https://api.dataxapi.com/v1/grok/answers/get" \
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
 | `grok.answers.get` | Grok web answers (Grok 网页版回答与来源) | Get Grok’s web response along with its searches, sources and suggested follow-up questions. Options include country, full screenshots. | $0.00522 per call; $0.0006 more for a full screenshot, only when delivered | one object |
+| `grok.videos.generate` | Grok Video 1.5 Lite API (Grok Video 1.5 Lite 视频生成) | Animate one 720×1280 PNG into a 5-second 720p portrait clip. Audio depends on the model. | By version/resolution, max $0.03 per ordered second. Defaults for 5 seconds (1_5_lite/720p $0.15). Round up once per order (max $0.15) | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
 - `grok.answers.get`: https://dataxapi.com/apis/grok/answers/get/?ref=skills-dataxapi-grok · https://dataxapi.com/apis/grok/answers/get.md
+- `grok.videos.generate`: https://dataxapi.com/apis/grok/videos/generate/?ref=skills-dataxapi-grok · https://dataxapi.com/apis/grok/videos/generate.md
 
 ## Paging and money
 

@@ -1,14 +1,14 @@
 ---
 name: dataxapi-google-search
-description: "Public Google Search data through DataXAPI: videos, images, keywords, flights, hotels, full. 25 endpoints, from $0.00018 a call, a failed call is free. Use when the user asks about Google Search content, accounts, comments or trends, or gives a Google Search link, ID or account name. 通过 DataXAPI 取Google 搜索的公开数据：视频、图片、关键词、flights、hotels、full。25 个接口，一次 $0.00018 起，失败不收费。用户问到Google 搜索的内容、账号、评论或热点，或给出Google 搜索的链接、编号、账号名时使用。"
+description: "Public Google Search data through DataXAPI: videos, images, keywords, flights, hotels, full. 27 endpoints, from $0.00018 a call, a failed call is free. Use when the user asks about Google Search content, accounts, comments or trends, or gives a Google Search link, ID or account name. 通过 DataXAPI 取Google 搜索的公开数据：视频、图片、关键词、flights、hotels、full。27 个接口，一次 $0.00018 起，失败不收费。用户问到Google 搜索的内容、账号、评论或热点，或给出Google 搜索的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Google 搜索数据 API · Google Search data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 25 Google Search endpoints, from $0.00018 a call, each at its own price (listed below). No Google Search account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 27 Google Search endpoints, from $0.00018 a call, each at its own price (listed below). No Google Search account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Google Search data (Google 搜索的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 25 Google Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 974cce55a7e1570e.
+DataXAPI returns public Google Search data (Google 搜索的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 27 Google Search endpoints with their prices and the questions each one answers. It was generated from catalog revision 25282316053e765a.
 
 What one call returns: `google_search.sources.search` with `query=ceramic pour over`, a recorded answer (2 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -99,6 +99,8 @@ curl -G "https://api.dataxapi.com/v1/google_search/sources/search" \
 | `google_search.full.results.search` | Google SERP (Google 搜索结果整页（SERP）) | Get a whole Google US results page in one call: ranked organic results plus People Also Ask, related searches, videos and products. | $0.00138 per call | one object |
 | `google_search.links.list` | Google redirect link resolver (Google 跳转链接还原) | Turn up to 20 Google redirect links into the addresses they point to, in one call. | $0.00018 per call | up to 20 |
 | `google_search.keywords.volume.get` | Google keyword search volume (Google 关键词月搜索量) | Get the US monthly search volume of up to 1,000 keywords in one call, with month-by-month figures. | $0.162 per call | up to 1000 |
+| `google_search.keywords.trending.list` | Google Trending Now searches (Google 实时突发热词) | Track Google breakouts, volumes, growth, start time and activity by country and time window. | $0.004 per call | up to 2000 |
+| `google_search.keywords.rising.list` | Google Trends top and rising queries (Google 趋势飙升关联词) | Get up to 25 top queries by relative score and 25 rising queries by growth percentage. | $0.004 per call | up to 50 |
 | `google_search.products.search` | Google Shopping search (Google 购物搜索) | Search Google Shopping by keyword: product title, current and original price, seller, rating, review count, image and link across stores, in 18 countries, up to 10 a call. Made for comparing prices. | $0.001 per call | up to 10 |
 | `google_search.videos.search` | Google Videos search (Google 视频搜索) | Search Google Videos by keyword: title, link, position and description of videos on YouTube, Facebook, news sites and elsewhere, from the last day, week or year if you wish, 10 a call. | $0.0015 per call | up to 10 |
 | `google_search.lens.search` | Google Lens image search (Google 以图搜图) | Give the URL of a picture and Google Lens finds the same and similar pictures online and the pages they are on, up to 60 a call. For tracing a picture's source, copies and look-alike products. | $0.0015 per call | up to 60 |
@@ -127,6 +129,8 @@ Each endpoint's whole contract (parameters, fields, a recorded response) is its 
 - `google_search.full.results.search`: https://dataxapi.com/apis/google_search/full/results/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/full/results/search.md
 - `google_search.links.list`: https://dataxapi.com/apis/google_search/links/list/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/links/list.md
 - `google_search.keywords.volume.get`: https://dataxapi.com/apis/google_search/keywords/volume/get/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/keywords/volume/get.md
+- `google_search.keywords.trending.list`: https://dataxapi.com/apis/google_search/keywords/trending/list/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/keywords/trending/list.md
+- `google_search.keywords.rising.list`: https://dataxapi.com/apis/google_search/keywords/rising/list/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/keywords/rising/list.md
 - `google_search.products.search`: https://dataxapi.com/apis/google_search/products/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/products/search.md
 - `google_search.videos.search`: https://dataxapi.com/apis/google_search/videos/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/videos/search.md
 - `google_search.lens.search`: https://dataxapi.com/apis/google_search/lens/search/?ref=skills-dataxapi-google-search · https://dataxapi.com/apis/google_search/lens/search.md

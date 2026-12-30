@@ -1,14 +1,14 @@
 ---
 name: dataxapi-alibaba
-description: "Public Alibaba.com data through DataXAPI: products. 1 endpoints, $0.0020 a call, a failed call is free. Use when the user asks about Alibaba.com content, accounts, comments or trends, or gives a Alibaba.com link, ID or account name. 通过 DataXAPI 取阿里巴巴国际站的公开数据：商品。1 个接口，一次 $0.0020，失败不收费。用户问到阿里巴巴国际站的内容、账号、评论或热点，或给出阿里巴巴国际站的链接、编号、账号名时使用。"
+description: "Public Alibaba.com data through DataXAPI: products. 2 endpoints, $0.0020 a call, a failed call is free. Use when the user asks about Alibaba.com content, accounts, comments or trends, or gives a Alibaba.com link, ID or account name. 通过 DataXAPI 取阿里巴巴国际站的公开数据：商品。2 个接口，一次 $0.0020，失败不收费。用户问到阿里巴巴国际站的内容、账号、评论或热点，或给出阿里巴巴国际站的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 阿里巴巴国际站数据 API · Alibaba.com data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 1 Alibaba.com endpoints, $0.0020 a call, each at its own price (listed below). No Alibaba.com account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 2 Alibaba.com endpoints, $0.0020 a call, each at its own price (listed below). No Alibaba.com account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Alibaba.com data (阿里巴巴国际站的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 1 Alibaba.com endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public Alibaba.com data (阿里巴巴国际站的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 2 Alibaba.com endpoints with their prices and the questions each one answers. It was generated from catalog revision 25282316053e765a.
 
 What one call returns: `alibaba.products.search` with `query=bamboo cups`, a recorded answer (25 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -89,10 +89,12 @@ curl -G "https://api.dataxapi.com/v1/alibaba/products/search" \
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
 | `alibaba.products.search` | Alibaba.com product search (阿里巴巴国际站商品搜索) | Search Alibaba.com by keyword: quoted price, seller and images, up to 25 a call, and with view=full the minimum order. | $0.002 per call | up to 25 |
+| `alibaba.products.get` | Alibaba.com product details (阿里巴巴国际站商品详情) | Get volume pricing or SKU options, MOQ, origin, lead times and media by Alibaba.com ID or URL. | $0.002 per call | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
 - `alibaba.products.search`: https://dataxapi.com/apis/alibaba/products/search/?ref=skills-dataxapi-alibaba · https://dataxapi.com/apis/alibaba/products/search.md
+- `alibaba.products.get`: https://dataxapi.com/apis/alibaba/products/get/?ref=skills-dataxapi-alibaba · https://dataxapi.com/apis/alibaba/products/get.md
 
 ## Paging and money
 

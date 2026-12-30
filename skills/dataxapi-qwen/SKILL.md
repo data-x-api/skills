@@ -1,14 +1,14 @@
 ---
 name: dataxapi-qwen
-description: "Public Qwen data through DataXAPI: answers, app, web. 3 endpoints, from $0.0075 a call, a failed call is free. Use when the user asks about Qwen content, accounts, comments or trends, or gives a Qwen link, ID or account name. 通过 DataXAPI 取千问的公开数据：回答、app、web。3 个接口，一次 $0.0075 起，失败不收费。用户问到千问的内容、账号、评论或热点，或给出千问的链接、编号、账号名时使用。"
+description: "Public Qwen data through DataXAPI: answers, app, web, shopping. 4 endpoints, from $0.0075 a call, a failed call is free. Use when the user asks about Qwen content, accounts, comments or trends, or gives a Qwen link, ID or account name. 通过 DataXAPI 取千问的公开数据：回答、app、web、shopping。4 个接口，一次 $0.0075 起，失败不收费。用户问到千问的内容、账号、评论或热点，或给出千问的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 千问数据 API · Qwen data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 3 Qwen endpoints, from $0.0075 a call, each at its own price (listed below). No Qwen account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 4 Qwen endpoints, from $0.0075 a call, each at its own price (listed below). No Qwen account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Qwen data (千问的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 3 Qwen endpoints with their prices and the questions each one answers. It was generated from catalog revision e9f16c6b1c2916d4.
+DataXAPI returns public Qwen data (千问的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 4 Qwen endpoints with their prices and the questions each one answers. It was generated from catalog revision 25282316053e765a.
 
 What one call returns: `qwen.answers.get` with `prompt=适合小户型的扫地机器人推荐哪款？`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -121,12 +121,14 @@ curl "https://api.dataxapi.com/v1/qwen/answers/get" \
 | `qwen.answers.get` | Qwen web answers (千问网页版回答与引用) | Send a question to Alibaba's Qwen on the web and get the full answer, the pages it cites and its searches. | $0.0075 per call | one object |
 | `qwen.app.answers.get` | Qwen app answers (千问 App 回答与引用) | Send a question to Alibaba's Qwen app and get the answer users see and the pages it cites. Options include full or mention-only screenshots. Collected while signed in. Account history may affect the answer. | $0.02292 per call; $0.02292 more for a full screenshot, only when delivered | one object |
 | `qwen.web.answers.get` | Qwen web answers with optional screenshots (千问网页版回答与截图) | See how Qwen answers on the web in a given province, including searches and sources. Options include province, thinking mode, full or mention-only screenshots. | $0.02292 per call; $0.02292 more for a full screenshot; $0.02292 more for deep thinking, only when delivered | one object |
+| `qwen.shopping.get` | Qwen shopping answers with product cards (千问购物问答与商品卡) | Get a Qwen shopping answer with any product cards, including stores, prices and positions. | $0.06 per call | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its own page; to read it here, take the Markdown version beside it.
 
 - `qwen.answers.get`: https://dataxapi.com/apis/qwen/answers/get/?ref=skills-dataxapi-qwen · https://dataxapi.com/apis/qwen/answers/get.md
 - `qwen.app.answers.get`: https://dataxapi.com/apis/qwen/app/answers/get/?ref=skills-dataxapi-qwen · https://dataxapi.com/apis/qwen/app/answers/get.md
 - `qwen.web.answers.get`: https://dataxapi.com/apis/qwen/web/answers/get/?ref=skills-dataxapi-qwen · https://dataxapi.com/apis/qwen/web/answers/get.md
+- `qwen.shopping.get`: https://dataxapi.com/apis/qwen/shopping/get/?ref=skills-dataxapi-qwen · https://dataxapi.com/apis/qwen/shopping/get.md
 
 ## Paging and money
 
