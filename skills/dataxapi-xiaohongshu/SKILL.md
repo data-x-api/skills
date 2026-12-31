@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 42 Xiaohongshu (RedNote) endpoints, from $0.0150 a call, each at its own price (listed below). No Xiaohongshu (RedNote) account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Xiaohongshu (RedNote) data (小红书的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 42 Xiaohongshu (RedNote) endpoints with their prices and the questions each one answers. It was generated from catalog revision 25282316053e765a.
+DataXAPI returns public Xiaohongshu (RedNote) data (小红书的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 42 Xiaohongshu (RedNote) endpoints with their prices and the questions each one answers. It was generated from catalog revision d47997e3f68b38b0.
 
 What one call returns: `xiaohongshu.notes.search` with `query=咖啡`, a recorded answer (15 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -96,7 +96,7 @@ curl -G "https://api.dataxapi.com/v1/xiaohongshu/notes/search" \
 
 ## Before you call
 
-- **IDs are 24 characters.** Notes, users, topics and products are named by 24 hexadecimal characters. A note's link ends in its ID (/explore/<id> or /discovery/item/<id>); short links and share texts are not taken.
+- **IDs are 24 characters.** Notes, users, topics and products are named by 24 hexadecimal characters. A note's link ends in its ID (/explore/<id> or /discovery/item/<id>); for note detail, you can also paste an xhslink.com short link or share text into `url`.
 - **Search returns an excerpt.** A search result is the card, not the note: its text is an excerpt and its title has lost its emoji. An account's note list gives the first 100 characters. Note detail has the whole text.
 - **A link that opens.** Search results carry a link with the access token the website asks for. An account's note list has no link: fetch the note by its ID to get one.
 - **No view counts.** Notes come without a view count: the platform does not give one.
@@ -147,7 +147,7 @@ curl -G "https://api.dataxapi.com/v1/xiaohongshu/notes/search" \
 | `xiaohongshu.shop.sellers.products.list` | Xiaohongshu shop inventory (小红书店铺在售商品) | List a shop’s SPUs, SKUs, sales and prices before and after coupons in default order. | $0.045 per call | up to 50 |
 | `xiaohongshu.pgy.keywords.metrics` | Xiaohongshu PGY keyword overview (小红书蒲公英关键词大盘) | Read search interest, searchers, note counts, impressions, reads and 30-day changes for one term. | $0.045 per call | one object |
 | `xiaohongshu.pgy.live_creators.search` | Xiaohongshu livestream buyer search (小红书蒲公英直播买手搜索) | Find up to 20 live shopping hosts per page with schedules, bookings, product slots and commissions. | $0.045 per call | up to 20 |
-| `xiaohongshu.notes.breakout.list` | Xiaohongshu breakout notes by small creators (小红书低粉黑马爆文榜) | Get up to 50 breakout notes by smaller creators with follower counts, engagement, likes and saves. | $0.015 per call | up to 50 |
+| `xiaohongshu.notes.breakout.list` | Xiaohongshu breakout notes by small creators (小红书低粉黑马爆文榜) | Get up to 50 breakout notes by smaller creators with follower counts, engagement, likes and saves. Yesterday’s chart updates daily at 18:00 UTC+8. Covers the past 30 days. | $0.015 per call | up to 50 |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its page: https://dataxapi.com/apis/xiaohongshu/?ref=skills-dataxapi-xiaohongshu, one link per endpoint. To read it here, take its Markdown version, https://dataxapi.com/apis/xiaohongshu.md, which links each endpoint's.
 
