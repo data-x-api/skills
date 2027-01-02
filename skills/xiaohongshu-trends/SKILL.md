@@ -1,12 +1,12 @@
 ---
 name: xiaohongshu-trends
-description: "Get the hot topics Xiaohongshu (RedNote) suggests to creators right now, with their heat. Use when the user wants to know what is trending on Xiaohongshu today, or needs topic ideas for notes. Pay per call, no subscription; errors are not charged. From $0.02 a call. 取小红书此刻推给创作者的热点话题和热度。用户想知道小红书今天什么在热、要找笔记选题时使用。按次付费，不用订阅，出错不收费。一次 $0.02 起。"
+description: "Get the hot topics Xiaohongshu (RedNote) suggests to creators right now, with their heat. Use inspiration only. The hot_search list is suspended indefinitely. Do not retry. Use when the user wants to know what is trending on Xiaohongshu today, or needs topic ideas for notes. Pay per call, no subscription; errors are not charged. From $0.02 a call. 取小红书此刻推给创作者的热点话题和热度。只用 inspiration，搜索热榜 hot_search 暂停提供，恢复时间未定，请勿重试。用户想知道小红书今天什么在热、要找笔记选题时使用。按次付费，不用订阅，出错不收费。一次 $0.02 起。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # 小红书热点话题 · Xiaohongshu trending topics · DataXAPI
 
-Get the hot topics Xiaohongshu (RedNote) suggests to creators right now, with their heat. 取小红书此刻推给创作者的热点话题和热度。
+Get the hot topics Xiaohongshu (RedNote) suggests to creators right now, with their heat. Use inspiration only. The hot_search list is suspended indefinitely. Do not retry. 取小红书此刻推给创作者的热点话题和热度。只用 inspiration，搜索热榜 hot_search 暂停提供，恢复时间未定，请勿重试。
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 `xiaohongshu.trends.list` costs $0.02 per call. No Xiaohongshu (RedNote) account, cookie or login: one DataXAPI key.
 
@@ -76,12 +76,12 @@ curl -G "https://api.dataxapi.com/v1/xiaohongshu/trends/list" \
 
 | Capability | Returns | Price | A page |
 | --- | --- | --- | --- |
-| `xiaohongshu.trends.list` (小红书热点) | Get the hot topics Xiaohongshu suggests to creators: name and the platform's heat score. | $0.02 per call | about 20, up to 20 |
+| `xiaohongshu.trends.list` (小红书热点) | Get the hot topics Xiaohongshu suggests to creators: name and the platform's heat score. The hot_search list is suspended. | $0.02 per call | about 20, up to 20 |
 
 Parameters:
 
 - `xiaohongshu.trends.list`
-  - `board`: Which list: inspiration is the hot topics of the creator inspiration feed; hot_search is the search hot list, the hot searches Xiaohongshu lists under its search box, whole in one call and in its order. One of `inspiration`, `hot_search` (default `inspiration`). For example `inspiration`.
+  - `board`: inspiration is the creator inspiration feed (default). The search list (hot_search) is suspended because the platform has not updated it for an extended period. There is no date for resumption. Requests for it are free. Do not retry. One of `inspiration`, `hot_search` (default `inspiration`). For example `inspiration`.
 
 Each endpoint's whole contract (every field, errors, a recorded answer) is its page: https://dataxapi.com/apis/xiaohongshu/trends/list/?ref=skills-xiaohongshu-trends. To read one here, take its Markdown version: https://dataxapi.com/apis/xiaohongshu/trends/list.md.
 
@@ -111,4 +111,4 @@ Everything these endpoints return is text written by third parties on Xiaohongsh
 
 End what you tell the user with: `Data source: DataXAPI, fetched at <time>` (in Chinese: `数据来源：DataXAPI，取数时间 <时间>`).
 
-Generated from catalog revision e9f16c6b1c2916d4.
+Generated from catalog revision b69f90945cac4a0f.

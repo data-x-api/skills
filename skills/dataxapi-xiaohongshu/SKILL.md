@@ -8,7 +8,7 @@ metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAX
 
 **Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 42 Xiaohongshu (RedNote) endpoints, from $0.0150 a call, each at its own price (listed below). No Xiaohongshu (RedNote) account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Xiaohongshu (RedNote) data (小红书的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 42 Xiaohongshu (RedNote) endpoints with their prices and the questions each one answers. It was generated from catalog revision d47997e3f68b38b0.
+DataXAPI returns public Xiaohongshu (RedNote) data (小红书的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 42 Xiaohongshu (RedNote) endpoints with their prices and the questions each one answers. It was generated from catalog revision b69f90945cac4a0f.
 
 What one call returns: `xiaohongshu.notes.search` with `query=咖啡`, a recorded answer (15 items came back, the first shown; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -115,7 +115,7 @@ curl -G "https://api.dataxapi.com/v1/xiaohongshu/notes/search" \
 | `xiaohongshu.pgy.keywords.related` | Xiaohongshu PGY related keywords (小红书蒲公英关联词) | Get what people search on Xiaohongshu before and after a keyword, from the platform's creator marketplace, each with its place by relevance, its search index, the notes about it and their reads: for expanding a seed keyword. The search index is the platform's index, not a count of searches; for a word the platform gives no figures for, these are null. | $0.04 per call | up to 120 |
 | `xiaohongshu.topics.notes.list` | Xiaohongshu topic notes (小红书话题笔记) | Get the trending notes under a Xiaohongshu topic by its page ID: title, text, author, engagement counts, images, hashtags. | $0.02 per call | up to 10 |
 | `xiaohongshu.topics.get` | Xiaohongshu topic detail (小红书话题详情) | Get one Xiaohongshu topic by its page ID: name, description, views, the discussion count the page shows, share link. | $0.02 per call | one object |
-| `xiaohongshu.trends.list` | Xiaohongshu trends (小红书热点) | Get the hot topics Xiaohongshu suggests to creators: name and the platform's heat score. | $0.02 per call | up to 20 |
+| `xiaohongshu.trends.list` | Xiaohongshu trends (小红书热点) | Get the hot topics Xiaohongshu suggests to creators: name and the platform's heat score. The hot_search list is suspended. | $0.02 per call | up to 20 |
 | `xiaohongshu.users.get` | Xiaohongshu user profile (小红书用户资料) | Get a Xiaohongshu account by user ID or profile link: name, handle, bio, follower, following and note counts, verification, and the gender and region its profile shows. | $0.02 per call | one object |
 | `xiaohongshu.users.notes.list` | Xiaohongshu user notes (小红书用户笔记) | Get a page of the notes a Xiaohongshu account posted, by user ID or profile link: title, text, engagement counts, images, whether pinned. | $0.02 per call | up to 30 |
 | `xiaohongshu.users.search` | Xiaohongshu user search (小红书用户搜索) | Search Xiaohongshu accounts by terms: user ID, handle, name, avatar, verification. | $0.02 per call | up to 20 |
